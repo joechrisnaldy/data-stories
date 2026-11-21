@@ -1,0 +1,43 @@
+# Gate configuration for Post 33. Run from Projects/analytics-blog:  python3 -m gate warm-countries-hours
+[post]
+slug = "do-people-in-warm-countries-really-chill"
+source = "draft/do-people-in-warm-countries-really-chill.src.md"
+rendered = "draft/do-people-in-warm-countries-really-chill.md"
+results = "results.json"
+sources = "docs/sources.json"
+build = ["build_analysis.py"]
+charts = "make_charts.py"
+chart_dir = "charts"
+docx = "draft/do-people-in-warm-countries-really-chill.docx"
+mdx = "../../joechrisnaldy-portfolio/site/src/content/blog/do-people-in-warm-countries-really-chill.mdx"
+extra = [["docs/README.src.md", "README.md"], ["docs/data-README.src.md", "data/README.md"]]
+
+# ---------------------------------------------------------------------------------------------------
+# [allow]: words or digits that are not results. Every entry says why. Stale entries fail the gate.
+[allow]
+"95 percent interval" = "the confidence level of the slope's interval, set in model.py (Z95 = 1.96, a normal approximation); a method setting, not a result"
+"CRU CY 4.10" = "the version name of the temperature data set as its publisher names it (CRU CY version 4.10); not a result"
+"first published in 1748" = "the original publication year of The Spirit of Laws, printed under the author's name on the stored edition's title page (sources/montesquieu-spirit-of-laws/spiritoflaws.pdf, page 1) and given in the reference entry as the original work's date; a bibliographic date, not a result"
+
+# ---------------------------------------------------------------------------------------------------
+# [claims]: every universal, superlative or causal word sits inside a phrase naming its licence.
+[claims]
+"warm countries are poorer because people there work less" = "the belief the post tests, stated as a belief and not as a finding; the hours test (hours.slope, its interval above zero) contradicts it"
+"largest countries by area" = "robust.largest: the sample's ten countries with the largest land area (World Bank AG.LND.TOTL.K2), dropped in build_analysis.robustness"
+"mountains are the most underrated factor" = "quoted from Pueyo (2025b), the follow-up post stored in sources/pueyo-followup-2025-10-01 (docs/provenance-audit.md, section 5)"
+"pattern here shows what goes together, not what causes what" = "states the limit of a cross-country comparison (the design's anti-goals: no causal claim from the pattern); no causal claim is made"
+
+# ---------------------------------------------------------------------------------------------------
+# [pairs]: a paragraph that sets figures from different samples side by side, with the reason.
+[pairs]
+
+# ---------------------------------------------------------------------------------------------------
+# [published]: a template for every text field of the live MDX front matter, and alt text per chart.
+[published]
+seoTitle = "Do People in Warm Countries Really Chill? I Counted the Hours"
+excerpt = "Warm countries are poorer, and a common answer is that people there take it easy. I counted the hours across {{sample.n:int}} countries: workers in warmer countries put in longer weeks."
+metaDescription = "Across {{sample.n:int}} countries, warmer ones work longer weeks, about {{hours.per10:dec1}} more hours a week per {{hours.per_degrees:int}} degrees. The income gap sits in GDP per hour worked."
+"alt:wc-1-income-by-temperature.png" = "A scatter of GDP per person against average temperature for {{sample.n:int}} countries, falling as temperature rises (correlation on the log scale {{pattern.corr:signed2}}), with Indonesia marked."
+"alt:wc-2-hours-by-temperature.png" = "A scatter of weekly hours actually worked per employed person against average temperature, rising by about {{hours.per10:dec1}} hours a week per {{hours.per_degrees:int}} degrees along the fitted line, with Indonesia marked."
+"alt:wc-3-output-per-hour.png" = "A scatter of GDP per hour worked against average temperature, falling as temperature rises (correlation on the log scale {{per_hour.corr:signed2}}), with Indonesia marked."
+"alt:wc-4-gap-split.png" = "Bars comparing the warm group of countries (averaging {{split.warm_bound:dec1}} degrees C or more) with the cold group ({{split.cold_bound:dec1}} degrees C or less): GDP per person {{split.gdp_pc.ratio:dec2}}, share aged {{sample.age_from:int}} and over {{split.working_age_share.ratio:dec2}}, share employed {{split.employed_share.ratio:dec2}}, hours per worker {{split.annual_hours.ratio:dec2}} and GDP per hour worked {{split.gdp_per_hour.ratio:dec2}} of the cold group's level."

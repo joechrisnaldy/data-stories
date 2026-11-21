@@ -1,0 +1,24 @@
+{
+ "round": 2,
+ "read": [
+  {
+   "sentence": "The group hours above are plain averages across countries; the split uses geometric means (averages in log terms).",
+   "kind": "sentence",
+   "cut_of": "The group hours above are plain averages across countries; the split uses geometric means (averages in log terms), so its parts add up exactly.",
+   "verdict": "CONFIRMED",
+   "evidence": "I rebuilt the 136-country sample from the raw ILOSTAT, World Bank and CRU files with my own csv/json code (final-read/rebuild.py and groups.py). It gives the same quarter bounds the post uses: cold max 10.233 C against next 10.367 C, and warm min 25.513 C against previous 25.497 C. The group hours above, 38.0 and 41.7 in draft line 21, are plain means: 37.9962 and 41.6897. Geometric means would print 37.8 and 41.4. So 'plain averages across countries' is true. The split matches geometric means and not plain means. Warm/cold geometric ratios are GDP per person 0.4003, share aged 15 and over 0.8765, employment 0.9795, hours 1.0969 and GDP per hour 0.4251. These match the prose (40 percent, 12 lower, 2 fewer, about 10 more, 57 lower) and chart 4's bars (0.40, 0.88, 0.98, 1.10, 0.43, under the chart note 'Geometric means by group'). Plain-mean ratios would give 0.584, an employment ratio of +0.4 percent and GDP per hour at -51 percent. So 'the split uses geometric means (averages in log terms)' is true. The cut clause 'so its parts add up exactly' was itself true: the log parts minus the total come to 7.8e-16. Removing it leaves nothing false and no dangling reference, and it removes the clash with the printed 93+14+2-10=99. 'The split' still points at the split in 'Where the gap sits' and chart 4. The next sentence, 'which does not change the split', still reads correctly. The MDX (line 76) has the same wording. No surface or [published] field in gate.toml still says 'add up' or 'exactly'.",
+   "date": "2026-11-21",
+   "seq": 1
+  },
+  {
+   "sentence": "[data/README.md] Also left out: Poland; the Cook Islands and Montserrat, which are not World Bank economies; New Caledonia and Venezuela, which have no World Bank GDP per person at purchasing power parity; and the West Bank and Gaza, which has no CRU country file. `python3 profile_data.py` prints each of them with its reason.",
+   "kind": "sentence",
+   "cut_of": "[data/README.md] Also left out: Poland, which has no year with hours and employment from the same ILOSTAT survey series; the Cook Islands and Montserrat, which are not World Bank economies; New Caledonia and Venezuela, which have no World Bank GDP per person at purchasing power parity; and the West Bank and Gaza, which has no CRU country file. `python3 profile_data.py` prints each of them with its reason.",
+   "verdict": "CONFIRMED",
+   "evidence": "My own rebuild from the raw files starts with the 143 economies that have BA-source hours and employment rows in 2015-2024. It drops exactly seven: COK, MAC, MSR, NCL, POL, PSE and VEN. Macao goes under the earlier sentence's rules, and the other six are the countries this sentence lists, so 'Also left out: Poland' is true and the list is complete. For Poland, hours in the window sit only under BA:2241 and the 15+ employment ratio only under BA:432. That leaves no same-source pair inside 2015-2024; the only same-source pairs are BA:2241 in 1997-1999. The cut removed the clause round 2 refuted ('no year ... from the same ILOSTAT survey series', false because of 1997-1999). What remains follows from the paragraph's own sample definition ('same labour force survey and year, the last such year from 2015 to 2024'), and it does not imply that Poland was dropped by the hours or employment rules. The other clauses still hold. COK and MSR are absent from wb_countries.json. NCL and VEN have 15 GDP PPP rows, all null. The CRU zip's 292 files have no West Bank, Gaza or Palestine file. 'Each of them with its reason' still points at the list: profile_data.py, run read-only (python3 -I -B), prints 'POL: no year in the window with hours and employment from the same survey' and a reason for each of the other six. docs/data-README.src.md line 10 has the same cut wording.",
+   "date": "2026-11-21",
+   "seq": 1
+  }
+ ],
+ "accepted": []
+}

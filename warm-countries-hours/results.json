@@ -1,0 +1,1423 @@
+{
+ "sample": {
+  "n": 136,
+  "sample": "ace7c0f42e7b",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dropped": [
+   {
+    "code": "POL",
+    "reason": "no year in the window with hours and employment from the same survey"
+   },
+   {
+    "code": "MAC",
+    "reason": "hours only as hours usually worked or a median"
+   },
+   {
+    "code": "COK",
+    "reason": "no World Bank GDP per person, age structure or population in its survey years"
+   },
+   {
+    "code": "MSR",
+    "reason": "no World Bank GDP per person, age structure or population in its survey years"
+   },
+   {
+    "code": "NCL",
+    "reason": "no World Bank GDP per person, age structure or population in its survey years"
+   },
+   {
+    "code": "VEN",
+    "reason": "no World Bank GDP per person, age structure or population in its survey years"
+   },
+   {
+    "code": "PSE",
+    "reason": "no CRU country file"
+   }
+  ],
+  "years": {
+   "2015": 4,
+   "2016": 3,
+   "2017": 7,
+   "2018": 4,
+   "2019": 13,
+   "2020": 1,
+   "2021": 4,
+   "2022": 7,
+   "2023": 6,
+   "2024": 87
+  },
+  "normals_from": 1991,
+  "normals_to": 2020,
+  "weeks": 52,
+  "age_from": 15,
+  "groups": 4,
+  "alt_groups": 3,
+  "pandemic_from": 2020,
+  "pandemic_to": 2021,
+  "rise_pp": 20,
+  "age_coverage_n": 9
+ },
+ "pattern": {
+  "n": 136,
+  "sample": "ace7c0f42e7b",
+  "corr": -0.4138
+ },
+ "hours": {
+  "n": 136,
+  "sample": "ace7c0f42e7b",
+  "slope": 0.1732,
+  "low": 0.0808,
+  "high": 0.2656,
+  "per_degrees": 10,
+  "per10": 1.7317,
+  "corr": 0.3024
+ },
+ "per_hour": {
+  "n": 136,
+  "sample": "ace7c0f42e7b",
+  "corr": -0.4361
+ },
+ "quarters": [
+  {
+   "n": 34,
+   "sample": "d830b90bdfd5",
+   "group": 1,
+   "temp_min": -4.5067,
+   "temp_max": 10.2333,
+   "hours": 37.9962,
+   "gdp_pc": 35065.38,
+   "gdp_per_hour": 38.8664
+  },
+  {
+   "n": 34,
+   "sample": "fe4233d065af",
+   "group": 2,
+   "temp_min": 10.3667,
+   "temp_max": 19.7967,
+   "hours": 38.9221,
+   "gdp_pc": 25039.12,
+   "gdp_per_hour": 29.3206
+  },
+  {
+   "n": 34,
+   "sample": "b8aef727a3bd",
+   "group": 3,
+   "temp_min": 20.2933,
+   "temp_max": 25.4967,
+   "hours": 40.5024,
+   "gdp_pc": 8962.87,
+   "gdp_per_hour": 11.5306
+  },
+  {
+   "n": 34,
+   "sample": "973aef625d1c",
+   "group": 4,
+   "temp_min": 25.5133,
+   "temp_max": 29.1967,
+   "hours": 41.6897,
+   "gdp_pc": 14037.5,
+   "gdp_per_hour": 16.5218
+  }
+ ],
+ "split": {
+  "n_warm": 34,
+  "n_cold": 34,
+  "n": 68,
+  "sample": "796c9d63c577",
+  "warm_min_temp": 25.5133,
+  "cold_max_temp": 10.2333,
+  "gdp_pc": {
+   "log_gap": -0.9155,
+   "ratio": 0.4003,
+   "pct_of_gap": 100.0,
+   "pct_of_gap_abs": 100.0,
+   "pct_more": 0.0,
+   "pct_less": 59.9676
+  },
+  "working_age_share": {
+   "log_gap": -0.1318,
+   "ratio": 0.8765,
+   "pct_of_gap": 14.3963,
+   "pct_of_gap_abs": 14.3963,
+   "pct_more": 0.0,
+   "pct_less": 12.348
+  },
+  "employed_share": {
+   "log_gap": -0.0207,
+   "ratio": 0.9795,
+   "pct_of_gap": 2.2632,
+   "pct_of_gap_abs": 2.2632,
+   "pct_more": 0.0,
+   "pct_less": 2.0506
+  },
+  "annual_hours": {
+   "log_gap": 0.0925,
+   "ratio": 1.0969,
+   "pct_of_gap": -10.102,
+   "pct_of_gap_abs": 10.102,
+   "pct_more": 9.6893,
+   "pct_less": 0.0
+  },
+  "gdp_per_hour": {
+   "log_gap": -0.8554,
+   "ratio": 0.4251,
+   "pct_of_gap": 93.4424,
+   "pct_of_gap_abs": 93.4424,
+   "pct_more": 0.0,
+   "pct_less": 57.4908
+  },
+  "cold_bound": 10.3,
+  "warm_bound": 25.5
+ },
+ "robust": {
+  "main_job": {
+   "n": 125,
+   "sample": "996638200b5d",
+   "slope": 0.1662,
+   "low": 0.0684,
+   "high": 0.264,
+   "per_degrees": 10,
+   "per10": 1.6617,
+   "corr": 0.2876
+  },
+  "without_largest": {
+   "n": 126,
+   "sample": "3c9f06e59e73",
+   "slope": 0.1783,
+   "low": 0.0769,
+   "high": 0.2796,
+   "per_degrees": 10,
+   "per10": 1.7829,
+   "corr": 0.2958
+  },
+  "without_doubtful": {
+   "n": 128,
+   "sample": "d99706a2a757",
+   "slope": 0.1593,
+   "low": 0.0629,
+   "high": 0.2558,
+   "per_degrees": 10,
+   "per10": 1.5932,
+   "corr": 0.2771
+  },
+  "doubtful": [
+   "CYM",
+   "HKG",
+   "KAZ",
+   "MAR",
+   "NZL",
+   "QAT",
+   "SGP",
+   "UKR"
+  ],
+  "largest": [
+   "ARG",
+   "AUS",
+   "CAN",
+   "DZA",
+   "IDN",
+   "IND",
+   "KAZ",
+   "MEX",
+   "RUS",
+   "USA"
+  ],
+  "largest_n": 10,
+  "thirds": {
+   "n_warm": 45,
+   "n_cold": 46,
+   "n": 91,
+   "sample": "6c901a3cc897",
+   "warm_min_temp": 24.12,
+   "cold_max_temp": 12.25,
+   "gdp_pc": {
+    "log_gap": -0.9669,
+    "ratio": 0.3802,
+    "pct_of_gap": 100.0,
+    "pct_of_gap_abs": 100.0,
+    "pct_more": 0.0,
+    "pct_less": 61.9757
+   },
+   "working_age_share": {
+    "log_gap": -0.1412,
+    "ratio": 0.8683,
+    "pct_of_gap": 14.6064,
+    "pct_of_gap_abs": 14.6064,
+    "pct_more": 0.0,
+    "pct_less": 13.1715
+   },
+   "employed_share": {
+    "log_gap": -0.0149,
+    "ratio": 0.9852,
+    "pct_of_gap": 1.542,
+    "pct_of_gap_abs": 1.542,
+    "pct_more": 0.0,
+    "pct_less": 1.48
+   },
+   "annual_hours": {
+    "log_gap": 0.0897,
+    "ratio": 1.0938,
+    "pct_of_gap": -9.2757,
+    "pct_of_gap_abs": 9.2757,
+    "pct_more": 9.3836,
+    "pct_less": 0.0
+   },
+   "gdp_per_hour": {
+    "log_gap": -0.9005,
+    "ratio": 0.4064,
+    "pct_of_gap": 93.1274,
+    "pct_of_gap_abs": 93.1274,
+    "pct_more": 0.0,
+    "pct_less": 59.363
+   }
+  },
+  "weighted": {
+   "n_warm": 34,
+   "n_cold": 34,
+   "n": 68,
+   "sample": "796c9d63c577",
+   "warm_min_temp": 25.5133,
+   "cold_max_temp": 10.2333,
+   "gdp_pc": {
+    "log_gap": -1.5092,
+    "ratio": 0.2211,
+    "pct_of_gap": 100.0,
+    "pct_of_gap_abs": 100.0,
+    "pct_more": 0.0,
+    "pct_less": 77.8903
+   },
+   "working_age_share": {
+    "log_gap": -0.1476,
+    "ratio": 0.8627,
+    "pct_of_gap": 9.7834,
+    "pct_of_gap_abs": 9.7834,
+    "pct_more": 0.0,
+    "pct_less": 13.7264
+   },
+   "employed_share": {
+    "log_gap": -0.0034,
+    "ratio": 0.9966,
+    "pct_of_gap": 0.2255,
+    "pct_of_gap_abs": 0.2255,
+    "pct_more": 0.0,
+    "pct_less": 0.3398
+   },
+   "annual_hours": {
+    "log_gap": 0.0934,
+    "ratio": 1.0979,
+    "pct_of_gap": -6.1886,
+    "pct_of_gap_abs": 6.1886,
+    "pct_more": 9.7897,
+    "pct_less": 0.0
+   },
+   "gdp_per_hour": {
+    "log_gap": -1.4515,
+    "ratio": 0.2342,
+    "pct_of_gap": 96.1797,
+    "pct_of_gap_abs": 96.1797,
+    "pct_more": 0.0,
+    "pct_less": 76.5781
+   }
+  }
+ },
+ "focus": {
+  "year": 2024,
+  "hours": 38.2,
+  "emp_ratio": 66.729,
+  "gdp_pc": 14470.72,
+  "temp": 26.1367,
+  "gdp_per_hour": 14.4785,
+  "temp_rank": 29
+ },
+ "quarter_hours_gap": 3.6935,
+ "countries": [
+  {
+   "code": "AFG",
+   "year": 2021,
+   "temp": 13.1133,
+   "hours": 39.6,
+   "gdp_pc": 2144.17,
+   "gdp_per_hour": 3.9576
+  },
+  {
+   "code": "AGO",
+   "year": 2024,
+   "temp": 21.8267,
+   "hours": 44.39,
+   "gdp_pc": 8752.8,
+   "gdp_per_hour": 10.6114
+  },
+  {
+   "code": "ALB",
+   "year": 2024,
+   "temp": 12.85,
+   "hours": 41.33,
+   "gdp_pc": 21640.98,
+   "gdp_per_hour": 20.8282
+  },
+  {
+   "code": "ARE",
+   "year": 2024,
+   "temp": 28.2333,
+   "hours": 50.82,
+   "gdp_pc": 69701.79,
+   "gdp_per_hour": 39.3858
+  },
+  {
+   "code": "ARG",
+   "year": 2024,
+   "temp": 15.41,
+   "hours": 36.45,
+   "gdp_pc": 26771.97,
+   "gdp_per_hour": 31.0742
+  },
+  {
+   "code": "ARM",
+   "year": 2017,
+   "temp": 8.5433,
+   "hours": 38.51,
+   "gdp_pc": 14243.87,
+   "gdp_per_hour": 17.8693
+  },
+  {
+   "code": "ATG",
+   "year": 2018,
+   "temp": 27.4133,
+   "hours": 40.57,
+   "gdp_pc": 28878.61,
+   "gdp_per_hour": 25.766
+  },
+  {
+   "code": "AUS",
+   "year": 2019,
+   "temp": 22.0467,
+   "hours": 33.03,
+   "gdp_pc": 58048.62,
+   "gdp_per_hour": 66.3172
+  },
+  {
+   "code": "AUT",
+   "year": 2024,
+   "temp": 7.5833,
+   "hours": 33.41,
+   "gdp_pc": 63787.99,
+   "gdp_per_hour": 73.6323
+  },
+  {
+   "code": "AZE",
+   "year": 2022,
+   "temp": 13.23,
+   "hours": 34.43,
+   "gdp_pc": 21051.24,
+   "gdp_per_hour": 24.5649
+  },
+  {
+   "code": "BEL",
+   "year": 2024,
+   "temp": 10.69,
+   "hours": 35.0,
+   "gdp_pc": 63311.28,
+   "gdp_per_hour": 79.6785
+  },
+  {
+   "code": "BGD",
+   "year": 2024,
+   "temp": 25.4367,
+   "hours": 46.73,
+   "gdp_pc": 8486.78,
+   "gdp_per_hour": 8.5445
+  },
+  {
+   "code": "BGR",
+   "year": 2024,
+   "temp": 11.4533,
+   "hours": 38.97,
+   "gdp_pc": 34221.39,
+   "gdp_per_hour": 37.0968
+  },
+  {
+   "code": "BHS",
+   "year": 2023,
+   "temp": 25.6433,
+   "hours": 39.2,
+   "gdp_pc": 35221.27,
+   "gdp_per_hour": 31.3383
+  },
+  {
+   "code": "BIH",
+   "year": 2024,
+   "temp": 11.04,
+   "hours": 41.04,
+   "gdp_pc": 20578.5,
+   "gdp_per_hour": 23.6853
+  },
+  {
+   "code": "BLR",
+   "year": 2024,
+   "temp": 7.28,
+   "hours": 39.1,
+   "gdp_pc": 29135.95,
+   "gdp_per_hour": 25.3685
+  },
+  {
+   "code": "BLZ",
+   "year": 2019,
+   "temp": 26.0967,
+   "hours": 40.45,
+   "gdp_pc": 11765.97,
+   "gdp_per_hour": 12.4974
+  },
+  {
+   "code": "BOL",
+   "year": 2024,
+   "temp": 21.38,
+   "hours": 37.52,
+   "gdp_pc": 11329.15,
+   "gdp_per_hour": 10.6875
+  },
+  {
+   "code": "BRN",
+   "year": 2024,
+   "temp": 27.8167,
+   "hours": 46.29,
+   "gdp_pc": 79071.73,
+   "gdp_per_hour": 67.8796
+  },
+  {
+   "code": "BTN",
+   "year": 2022,
+   "temp": 5.6233,
+   "hours": 54.42,
+   "gdp_pc": 14061.31,
+   "gdp_per_hour": 10.7407
+  },
+  {
+   "code": "CAN",
+   "year": 2024,
+   "temp": -4.5067,
+   "hours": 35.24,
+   "gdp_pc": 57534.09,
+   "gdp_per_hour": 60.3379
+  },
+  {
+   "code": "CHE",
+   "year": 2024,
+   "temp": 6.9167,
+   "hours": 35.21,
+   "gdp_pc": 85448.06,
+   "gdp_per_hour": 84.9751
+  },
+  {
+   "code": "CHL",
+   "year": 2024,
+   "temp": 9.2167,
+   "hours": 39.43,
+   "gdp_pc": 30267.64,
+   "gdp_per_hour": 31.2648
+  },
+  {
+   "code": "CIV",
+   "year": 2019,
+   "temp": 26.9433,
+   "hours": 42.61,
+   "gdp_pc": 5894.92,
+   "gdp_per_hour": 7.3035
+  },
+  {
+   "code": "COL",
+   "year": 2024,
+   "temp": 25.2433,
+   "hours": 43.19,
+   "gdp_pc": 18481.84,
+   "gdp_per_hour": 17.9766
+  },
+  {
+   "code": "COM",
+   "year": 2021,
+   "temp": 25.03,
+   "hours": 37.75,
+   "gdp_pc": 3449.04,
+   "gdp_per_hour": 5.3707
+  },
+  {
+   "code": "CRI",
+   "year": 2024,
+   "temp": 25.5133,
+   "hours": 42.47,
+   "gdp_pc": 27325.05,
+   "gdp_per_hour": 28.3827
+  },
+  {
+   "code": "CUW",
+   "year": 2018,
+   "temp": 28.3133,
+   "hours": 36.6,
+   "gdp_pc": 29256.82,
+   "gdp_per_hour": 38.4259
+  },
+  {
+   "code": "CYM",
+   "year": 2015,
+   "temp": 27.8667,
+   "hours": 42.0,
+   "gdp_pc": 73315.38,
+   "gdp_per_hour": 51.4292
+  },
+  {
+   "code": "CYP",
+   "year": 2024,
+   "temp": 18.7333,
+   "hours": 37.67,
+   "gdp_pc": 52861.84,
+   "gdp_per_hour": 51.9277
+  },
+  {
+   "code": "CZE",
+   "year": 2024,
+   "temp": 8.5467,
+   "hours": 37.95,
+   "gdp_pc": 47972.53,
+   "gdp_per_hour": 48.7072
+  },
+  {
+   "code": "DEU",
+   "year": 2024,
+   "temp": 9.5167,
+   "hours": 33.27,
+   "gdp_pc": 62654.6,
+   "gdp_per_hour": 70.3855
+  },
+  {
+   "code": "DNK",
+   "year": 2024,
+   "temp": 8.67,
+   "hours": 32.39,
+   "gdp_pc": 71034.58,
+   "gdp_per_hour": 81.7217
+  },
+  {
+   "code": "DOM",
+   "year": 2024,
+   "temp": 25.35,
+   "hours": 40.6,
+   "gdp_pc": 24229.89,
+   "gdp_per_hour": 25.2365
+  },
+  {
+   "code": "DZA",
+   "year": 2017,
+   "temp": 23.3233,
+   "hours": 43.7,
+   "gdp_pc": 15427.66,
+   "gdp_per_hour": 26.2636
+  },
+  {
+   "code": "ECU",
+   "year": 2024,
+   "temp": 21.8533,
+   "hours": 33.67,
+   "gdp_pc": 13922.42,
+   "gdp_per_hour": 16.8928
+  },
+  {
+   "code": "EGY",
+   "year": 2024,
+   "temp": 23.0,
+   "hours": 45.12,
+   "gdp_pc": 16798.15,
+   "gdp_per_hour": 23.3416
+  },
+  {
+   "code": "ESP",
+   "year": 2024,
+   "temp": 14.1567,
+   "hours": 36.32,
+   "gdp_pc": 48460.29,
+   "gdp_per_hour": 57.2853
+  },
+  {
+   "code": "EST",
+   "year": 2024,
+   "temp": 6.3033,
+   "hours": 35.8,
+   "gdp_pc": 41185.83,
+   "gdp_per_hour": 42.3302
+  },
+  {
+   "code": "ETH",
+   "year": 2021,
+   "temp": 23.1667,
+   "hours": 31.92,
+   "gdp_pc": 2588.41,
+   "gdp_per_hour": 3.9683
+  },
+  {
+   "code": "FIN",
+   "year": 2024,
+   "temp": 2.5933,
+   "hours": 33.83,
+   "gdp_pc": 55901.32,
+   "gdp_per_hour": 66.9335
+  },
+  {
+   "code": "FJI",
+   "year": 2024,
+   "temp": 25.11,
+   "hours": 37.33,
+   "gdp_pc": 13592.46,
+   "gdp_per_hour": 18.5088
+  },
+  {
+   "code": "FRA",
+   "year": 2024,
+   "temp": 11.74,
+   "hours": 35.49,
+   "gdp_pc": 54799.35,
+   "gdp_per_hour": 67.9318
+  },
+  {
+   "code": "GAB",
+   "year": 2024,
+   "temp": 25.21,
+   "hours": 46.31,
+   "gdp_pc": 18923.66,
+   "gdp_per_hour": 30.244
+  },
+  {
+   "code": "GBR",
+   "year": 2024,
+   "temp": 9.28,
+   "hours": 35.08,
+   "gdp_pc": 53412.06,
+   "gdp_per_hour": 59.5847
+  },
+  {
+   "code": "GEO",
+   "year": 2024,
+   "temp": 8.1167,
+   "hours": 39.91,
+   "gdp_pc": 24146.62,
+   "gdp_per_hour": 23.9984
+  },
+  {
+   "code": "GHA",
+   "year": 2015,
+   "temp": 27.7033,
+   "hours": 35.06,
+   "gdp_pc": 5607.37,
+   "gdp_per_hour": 7.7625
+  },
+  {
+   "code": "GMB",
+   "year": 2023,
+   "temp": 28.5633,
+   "hours": 41.57,
+   "gdp_pc": 2963.6,
+   "gdp_per_hour": 5.2018
+  },
+  {
+   "code": "GNB",
+   "year": 2018,
+   "temp": 27.8467,
+   "hours": 42.99,
+   "gdp_pc": 2373.65,
+   "gdp_per_hour": 2.969
+  },
+  {
+   "code": "GRC",
+   "year": 2024,
+   "temp": 15.8433,
+   "hours": 39.81,
+   "gdp_pc": 37474.28,
+   "gdp_per_hour": 43.9881
+  },
+  {
+   "code": "GRD",
+   "year": 2023,
+   "temp": 26.5033,
+   "hours": 42.42,
+   "gdp_pc": 17093.16,
+   "gdp_per_hour": 16.5481
+  },
+  {
+   "code": "GTM",
+   "year": 2024,
+   "temp": 24.1233,
+   "hours": 42.0,
+   "gdp_pc": 12643.98,
+   "gdp_per_hour": 13.3455
+  },
+  {
+   "code": "GUY",
+   "year": 2024,
+   "temp": 26.3367,
+   "hours": 45.83,
+   "gdp_pc": 70516.7,
+   "gdp_per_hour": 78.6272
+  },
+  {
+   "code": "HKG",
+   "year": 2016,
+   "temp": 23.17,
+   "hours": 43.0,
+   "gdp_pc": 63749.43,
+   "gdp_per_hour": 54.6165
+  },
+  {
+   "code": "HRV",
+   "year": 2024,
+   "temp": 12.28,
+   "hours": 37.6,
+   "gdp_pc": 42828.8,
+   "gdp_per_hour": 49.7251
+  },
+  {
+   "code": "HUN",
+   "year": 2024,
+   "temp": 11.2933,
+   "hours": 37.18,
+   "gdp_pc": 40747.2,
+   "gdp_per_hour": 41.8502
+  },
+  {
+   "code": "IDN",
+   "year": 2024,
+   "temp": 26.1367,
+   "hours": 38.2,
+   "gdp_pc": 14470.72,
+   "gdp_per_hour": 14.4785
+  },
+  {
+   "code": "IND",
+   "year": 2024,
+   "temp": 24.12,
+   "hours": 45.72,
+   "gdp_pc": 9416.05,
+   "gdp_per_hour": 9.8263
+  },
+  {
+   "code": "IRL",
+   "year": 2024,
+   "temp": 9.9633,
+   "hours": 34.15,
+   "gdp_pc": 118833.31,
+   "gdp_per_hour": 130.7285
+  },
+  {
+   "code": "IRN",
+   "year": 2024,
+   "temp": 18.5567,
+   "hours": 46.78,
+   "gdp_pc": 17484.13,
+   "gdp_per_hour": 24.646
+  },
+  {
+   "code": "IRQ",
+   "year": 2021,
+   "temp": 22.7467,
+   "hours": 31.71,
+   "gdp_pc": 12731.75,
+   "gdp_per_hour": 37.4945
+  },
+  {
+   "code": "ISL",
+   "year": 2024,
+   "temp": 2.28,
+   "hours": 36.32,
+   "gdp_pc": 68230.36,
+   "gdp_per_hour": 59.7389
+  },
+  {
+   "code": "ISR",
+   "year": 2024,
+   "temp": 19.7067,
+   "hours": 37.74,
+   "gdp_pc": 47388.72,
+   "gdp_per_hour": 53.3214
+  },
+  {
+   "code": "ITA",
+   "year": 2024,
+   "temp": 14.6267,
+   "hours": 35.96,
+   "gdp_pc": 53284.87,
+   "gdp_per_hour": 69.405
+  },
+  {
+   "code": "JAM",
+   "year": 2024,
+   "temp": 26.4667,
+   "hours": 39.27,
+   "gdp_pc": 11340.26,
+   "gdp_per_hour": 10.4048
+  },
+  {
+   "code": "JOR",
+   "year": 2024,
+   "temp": 19.3767,
+   "hours": 48.13,
+   "gdp_pc": 10468.27,
+   "gdp_per_hour": 17.7641
+  },
+  {
+   "code": "JPN",
+   "year": 2019,
+   "temp": 12.3167,
+   "hours": 37.8,
+   "gdp_pc": 46055.35,
+   "gdp_per_hour": 44.1571
+  },
+  {
+   "code": "KAZ",
+   "year": 2015,
+   "temp": 7.2633,
+   "hours": 38.0,
+   "gdp_pc": 30893.76,
+   "gdp_per_hour": 31.9772
+  },
+  {
+   "code": "KGZ",
+   "year": 2023,
+   "temp": 2.8267,
+   "hours": 38.66,
+   "gdp_pc": 6575.78,
+   "gdp_per_hour": 8.8445
+  },
+  {
+   "code": "KHM",
+   "year": 2019,
+   "temp": 27.3233,
+   "hours": 46.45,
+   "gdp_pc": 6448.88,
+   "gdp_per_hour": 5.1384
+  },
+  {
+   "code": "KOR",
+   "year": 2024,
+   "temp": 12.8167,
+   "hours": 37.88,
+   "gdp_pc": 55070.94,
+   "gdp_per_hour": 49.6467
+  },
+  {
+   "code": "LAO",
+   "year": 2022,
+   "temp": 23.7867,
+   "hours": 41.53,
+   "gdp_pc": 8183.03,
+   "gdp_per_hour": 8.4122
+  },
+  {
+   "code": "LBN",
+   "year": 2019,
+   "temp": 16.72,
+   "hours": 47.57,
+   "gdp_pc": 15659.57,
+   "gdp_per_hour": 20.2483
+  },
+  {
+   "code": "LBR",
+   "year": 2017,
+   "temp": 25.4967,
+   "hours": 47.64,
+   "gdp_pc": 1661.3,
+   "gdp_per_hour": 2.6372
+  },
+  {
+   "code": "LCA",
+   "year": 2024,
+   "temp": 26.2667,
+   "hours": 40.51,
+   "gdp_pc": 24699.97,
+   "gdp_per_hour": 22.9866
+  },
+  {
+   "code": "LKA",
+   "year": 2024,
+   "temp": 27.5533,
+   "hours": 43.02,
+   "gdp_pc": 13793.07,
+   "gdp_per_hour": 17.4556
+  },
+  {
+   "code": "LSO",
+   "year": 2024,
+   "temp": 12.25,
+   "hours": 49.26,
+   "gdp_pc": 2697.63,
+   "gdp_per_hour": 3.0246
+  },
+  {
+   "code": "LTU",
+   "year": 2024,
+   "temp": 7.3067,
+   "hours": 37.95,
+   "gdp_pc": 47462.0,
+   "gdp_per_hour": 47.7578
+  },
+  {
+   "code": "LUX",
+   "year": 2024,
+   "temp": 9.6033,
+   "hours": 35.22,
+   "gdp_pc": 128475.28,
+   "gdp_per_hour": 142.7827
+  },
+  {
+   "code": "LVA",
+   "year": 2024,
+   "temp": 6.8267,
+   "hours": 37.8,
+   "gdp_pc": 37615.08,
+   "gdp_per_hour": 39.7459
+  },
+  {
+   "code": "MAR",
+   "year": 2022,
+   "temp": 17.88,
+   "hours": 44.0,
+   "gdp_pc": 8690.45,
+   "gdp_per_hour": 13.1995
+  },
+  {
+   "code": "MDA",
+   "year": 2024,
+   "temp": 10.74,
+   "hours": 39.41,
+   "gdp_pc": 16393.86,
+   "gdp_per_hour": 14.0211
+  },
+  {
+   "code": "MDG",
+   "year": 2015,
+   "temp": 23.1533,
+   "hours": 34.52,
+   "gdp_pc": 1627.58,
+   "gdp_per_hour": 1.8418
+  },
+  {
+   "code": "MEX",
+   "year": 2024,
+   "temp": 21.7967,
+   "hours": 42.19,
+   "gdp_pc": 21970.35,
+   "gdp_per_hour": 22.295
+  },
+  {
+   "code": "MKD",
+   "year": 2024,
+   "temp": 10.91,
+   "hours": 39.02,
+   "gdp_pc": 24203.19,
+   "gdp_per_hour": 31.415
+  },
+  {
+   "code": "MLI",
+   "year": 2024,
+   "temp": 29.1967,
+   "hours": 42.29,
+   "gdp_pc": 2917.93,
+   "gdp_per_hour": 4.1631
+  },
+  {
+   "code": "MLT",
+   "year": 2024,
+   "temp": 19.5767,
+   "hours": 37.14,
+   "gdp_pc": 62398.49,
+   "gdp_per_hour": 52.67
+  },
+  {
+   "code": "MMR",
+   "year": 2019,
+   "temp": 23.88,
+   "hours": 45.76,
+   "gdp_pc": 6562.99,
+   "gdp_per_hour": 6.1338
+  },
+  {
+   "code": "MNE",
+   "year": 2024,
+   "temp": 10.2333,
+   "hours": 42.86,
+   "gdp_pc": 28105.59,
+   "gdp_per_hour": 27.314
+  },
+  {
+   "code": "MNG",
+   "year": 2024,
+   "temp": 0.7167,
+   "hours": 46.72,
+   "gdp_pc": 16842.65,
+   "gdp_per_hour": 17.5554
+  },
+  {
+   "code": "MRT",
+   "year": 2017,
+   "temp": 28.7433,
+   "hours": 41.06,
+   "gdp_pc": 6050.62,
+   "gdp_per_hour": 13.7804
+  },
+  {
+   "code": "MUS",
+   "year": 2024,
+   "temp": 22.9233,
+   "hours": 38.34,
+   "gdp_pc": 27844.9,
+   "gdp_per_hour": 30.1663
+  },
+  {
+   "code": "MWI",
+   "year": 2024,
+   "temp": 22.81,
+   "hours": 28.03,
+   "gdp_pc": 1634.25,
+   "gdp_per_hour": 4.5086
+  },
+  {
+   "code": "MYS",
+   "year": 2022,
+   "temp": 26.5767,
+   "hours": 44.7,
+   "gdp_pc": 32129.22,
+   "gdp_per_hour": 26.9364
+  },
+  {
+   "code": "NAM",
+   "year": 2018,
+   "temp": 20.34,
+   "hours": 44.91,
+   "gdp_pc": 11214.39,
+   "gdp_per_hour": 16.1134
+  },
+  {
+   "code": "NER",
+   "year": 2017,
+   "temp": 27.94,
+   "hours": 39.72,
+   "gdp_pc": 1515.48,
+   "gdp_per_hour": 5.868
+  },
+  {
+   "code": "NLD",
+   "year": 2024,
+   "temp": 10.3667,
+   "hours": 30.24,
+   "gdp_pc": 70493.91,
+   "gdp_per_hour": 79.7268
+  },
+  {
+   "code": "NOR",
+   "year": 2024,
+   "temp": 2.7333,
+   "hours": 32.6,
+   "gdp_pc": 94803.67,
+   "gdp_per_hour": 105.7749
+  },
+  {
+   "code": "NPL",
+   "year": 2017,
+   "temp": 9.8967,
+   "hours": 41.04,
+   "gdp_pc": 4071.7,
+   "gdp_per_hour": 7.8751
+  },
+  {
+   "code": "NZL",
+   "year": 2019,
+   "temp": 10.9733,
+   "hours": 33.0,
+   "gdp_pc": 47392.19,
+   "gdp_per_hour": 50.5028
+  },
+  {
+   "code": "PAK",
+   "year": 2019,
+   "temp": 20.8833,
+   "hours": 45.97,
+   "gdp_pc": 5295.95,
+   "gdp_per_hour": 7.2874
+  },
+  {
+   "code": "PAN",
+   "year": 2024,
+   "temp": 26.1233,
+   "hours": 36.01,
+   "gdp_pc": 36394.92,
+   "gdp_per_hour": 45.1867
+  },
+  {
+   "code": "PER",
+   "year": 2024,
+   "temp": 19.7967,
+   "hours": 38.45,
+   "gdp_pc": 15708.83,
+   "gdp_per_hour": 14.9718
+  },
+  {
+   "code": "PHL",
+   "year": 2024,
+   "temp": 26.66,
+   "hours": 41.17,
+   "gdp_pc": 10378.17,
+   "gdp_per_hour": 11.4318
+  },
+  {
+   "code": "PRT",
+   "year": 2024,
+   "temp": 16.1233,
+   "hours": 37.21,
+   "gdp_pc": 42228.16,
+   "gdp_per_hour": 45.5754
+  },
+  {
+   "code": "QAT",
+   "year": 2019,
+   "temp": 28.0433,
+   "hours": 48.0,
+   "gdp_pc": 113160.97,
+   "gdp_per_hour": 60.3766
+  },
+  {
+   "code": "ROU",
+   "year": 2024,
+   "temp": 10.09,
+   "hours": 38.72,
+   "gdp_pc": 40503.83,
+   "gdp_per_hour": 48.5018
+  },
+  {
+   "code": "RUS",
+   "year": 2024,
+   "temp": -3.8033,
+   "hours": 39.17,
+   "gdp_pc": 41891.17,
+   "gdp_per_hour": 40.5014
+  },
+  {
+   "code": "RWA",
+   "year": 2024,
+   "temp": 18.4,
+   "hours": 29.92,
+   "gdp_pc": 3325.01,
+   "gdp_per_hour": 6.0574
+  },
+  {
+   "code": "SDN",
+   "year": 2022,
+   "temp": 27.9567,
+   "hours": 50.72,
+   "gdp_pc": 3132.08,
+   "gdp_per_hour": 5.7408
+  },
+  {
+   "code": "SEN",
+   "year": 2024,
+   "temp": 28.8033,
+   "hours": 48.31,
+   "gdp_pc": 4477.82,
+   "gdp_per_hour": 6.8677
+  },
+  {
+   "code": "SGP",
+   "year": 2020,
+   "temp": 27.6667,
+   "hours": 42.6,
+   "gdp_pc": 116684.21,
+   "gdp_per_hour": 92.9863
+  },
+  {
+   "code": "SOM",
+   "year": 2019,
+   "temp": 27.2033,
+   "hours": 31.42,
+   "gdp_pc": 1491.29,
+   "gdp_per_hour": 6.2509
+  },
+  {
+   "code": "SRB",
+   "year": 2024,
+   "temp": 11.52,
+   "hours": 40.96,
+   "gdp_pc": 26900.74,
+   "gdp_per_hour": 26.8016
+  },
+  {
+   "code": "SVK",
+   "year": 2024,
+   "temp": 8.34,
+   "hours": 37.91,
+   "gdp_pc": 40302.45,
+   "gdp_per_hour": 41.6946
+  },
+  {
+   "code": "SVN",
+   "year": 2024,
+   "temp": 9.85,
+   "hours": 37.61,
+   "gdp_pc": 48658.03,
+   "gdp_per_hour": 51.5754
+  },
+  {
+   "code": "SWE",
+   "year": 2024,
+   "temp": 3.3667,
+   "hours": 34.49,
+   "gdp_pc": 62558.41,
+   "gdp_per_hour": 68.1051
+  },
+  {
+   "code": "SWZ",
+   "year": 2023,
+   "temp": 22.1433,
+   "hours": 42.74,
+   "gdp_pc": 10181.5,
+   "gdp_per_hour": 20.6195
+  },
+  {
+   "code": "SYC",
+   "year": 2024,
+   "temp": 27.13,
+   "hours": 40.99,
+   "gdp_pc": 29288.02,
+   "gdp_per_hour": 27.082
+  },
+  {
+   "code": "THA",
+   "year": 2024,
+   "temp": 26.9667,
+   "hours": 42.53,
+   "gdp_pc": 21882.21,
+   "gdp_per_hour": 17.2611
+  },
+  {
+   "code": "TJK",
+   "year": 2016,
+   "temp": 2.7467,
+   "hours": 40.29,
+   "gdp_pc": 3169.97,
+   "gdp_per_hour": 5.9845
+  },
+  {
+   "code": "TLS",
+   "year": 2016,
+   "temp": 25.0367,
+   "hours": 30.74,
+   "gdp_pc": 4515.42,
+   "gdp_per_hour": 7.1769
+  },
+  {
+   "code": "TON",
+   "year": 2023,
+   "temp": 25.73,
+   "hours": 31.8,
+   "gdp_pc": 7031.32,
+   "gdp_per_hour": 13.0624
+  },
+  {
+   "code": "TUN",
+   "year": 2019,
+   "temp": 20.2933,
+   "hours": 44.26,
+   "gdp_pc": 13243.9,
+   "gdp_per_hour": 18.9541
+  },
+  {
+   "code": "TUR",
+   "year": 2024,
+   "temp": 11.7433,
+   "hours": 42.76,
+   "gdp_pc": 36154.49,
+   "gdp_per_hour": 41.8341
+  },
+  {
+   "code": "TZA",
+   "year": 2024,
+   "temp": 22.93,
+   "hours": 40.72,
+   "gdp_pc": 3713.26,
+   "gdp_per_hour": 3.6674
+  },
+  {
+   "code": "UGA",
+   "year": 2017,
+   "temp": 23.5433,
+   "hours": 35.12,
+   "gdp_pc": 2543.85,
+   "gdp_per_hour": 3.7715
+  },
+  {
+   "code": "UKR",
+   "year": 2019,
+   "temp": 9.2833,
+   "hours": 39.0,
+   "gdp_pc": 17636.55,
+   "gdp_per_hour": 19.8753
+  },
+  {
+   "code": "URY",
+   "year": 2024,
+   "temp": 17.97,
+   "hours": 36.84,
+   "gdp_pc": 32149.48,
+   "gdp_per_hour": 34.1654
+  },
+  {
+   "code": "USA",
+   "year": 2024,
+   "temp": 9.2633,
+   "hours": 37.56,
+   "gdp_pc": 75698.18,
+   "gdp_per_hour": 78.0344
+  },
+  {
+   "code": "VNM",
+   "year": 2024,
+   "temp": 24.9867,
+   "hours": 41.85,
+   "gdp_pc": 14396.42,
+   "gdp_per_hour": 12.0779
+  },
+  {
+   "code": "WSM",
+   "year": 2022,
+   "temp": 27.52,
+   "hours": 39.8,
+   "gdp_pc": 6450.19,
+   "gdp_per_hour": 12.2418
+  },
+  {
+   "code": "XKX",
+   "year": 2024,
+   "temp": 9.7733,
+   "hours": 42.25,
+   "gdp_pc": 15716.29,
+   "gdp_per_hour": 26.6641
+  },
+  {
+   "code": "ZAF",
+   "year": 2024,
+   "temp": 18.43,
+   "hours": 42.39,
+   "gdp_pc": 13597.65,
+   "gdp_per_hour": 22.117
+  },
+  {
+   "code": "ZMB",
+   "year": 2024,
+   "temp": 22.0433,
+   "hours": 42.91,
+   "gdp_pc": 3708.07,
+   "gdp_per_hour": 4.7582
+  },
+  {
+   "code": "ZWE",
+   "year": 2024,
+   "temp": 21.98,
+   "hours": 46.16,
+   "gdp_pc": 5211.9,
+   "gdp_per_hour": 6.5874
+  }
+ ]
+}
