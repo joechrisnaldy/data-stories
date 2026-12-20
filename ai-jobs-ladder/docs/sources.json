@@ -1,0 +1,102 @@
+{
+ "himstat_date": {
+  "doc": "sources/himstat-2019/article.txt",
+  "sha256": "7db38bf5cce03d9aa8363c021e70a329f642578beee56da52312fd2d51fe9bb7",
+  "extracted_with": "store_text.py (markup removed, the page title written as the first line) from the stored page beside it",
+  "fetched_from": "https://student-activity.binus.ac.id/himstat/2019/07/apakah-teknologi-sudah-kelewatan/",
+  "page": "web page",
+  "locator": "the sidebar field labelled Date beside the article, after the byline",
+  "quote": "Date 23 July 2019",
+  "ref": "Chrisnaldy 2019",
+  "title": "Apakah teknologi sudah kelewatan?",
+  "values": {
+   "day": 23,
+   "year": 2019
+  }
+ },
+ "himstat_deep_blue": {
+  "doc": "sources/himstat-2019/article.txt",
+  "sha256": "7db38bf5cce03d9aa8363c021e70a329f642578beee56da52312fd2d51fe9bb7",
+  "extracted_with": "store_text.py (markup removed, the page title written as the first line) from the stored page beside it",
+  "fetched_from": "https://student-activity.binus.ac.id/himstat/2019/07/apakah-teknologi-sudah-kelewatan/",
+  "page": "web page",
+  "locator": "the first sentence of the article body under the heading Apakah Teknologi Sudah Kelewatan?",
+  "quote": "Pada 12 Mei 1987 AI milik IBM 'deepblue' berhasil mengalahkan Garry Kasparov",
+  "ref": "Chrisnaldy 2019",
+  "title": "Apakah teknologi sudah kelewatan?",
+  "values": {
+   "day": 12,
+   "year": 1987
+  }
+ },
+ "ibm_rematch": {
+  "doc": "sources/deep-blue/ibm_history_deep_blue.txt",
+  "sha256": "97b8f0974119368d913be1c5360a5dce590fb45362eccd5bd57143721cc19e08",
+  "extracted_with": "store_text.py (markup removed, the page title written as the first line) from the stored page beside it",
+  "fetched_from": "https://www.ibm.com/history/deep-blue",
+  "page": "web page",
+  "locator": "IBM Heritage page Deep Blue, section Challenging Garry Kasparov",
+  "quote": "Deep Blue again squared off against Kasparov in May 1997",
+  "ref": "IBM n.d.",
+  "title": "Deep Blue",
+  "values": {
+   "year": 1997
+  }
+ },
+ "brookings_high_risk": {
+  "doc": "sources/brookings/brookings_landing.txt",
+  "sha256": "c7d73143606fbbe47589059e527e2690b773f2120e11b16ca1b33604ce416344",
+  "extracted_with": "store_text.py (markup removed, the page title written as the first line) from the stored page beside it",
+  "fetched_from": "https://www.brookings.edu/articles/automation-and-artificial-intelligence-how-machines-affect-people-and-places/",
+  "page": "web page",
+  "locator": "section Findings, under the finding on routine physical and cognitive tasks",
+  "quote": "Such jobs are deemed to face \"high risk\" with over 70 percent of their tasks potentially automatable.",
+  "ref": "Muro 2019",
+  "title": "Automation and artificial intelligence: How machines are affecting people and places",
+  "values": {
+   "pct": 70
+  }
+ },
+ "canaries_young": {
+  "doc": "sources/canaries/Canaries_August2026.txt",
+  "sha256": "648f1e7b544e4f74e9db684dbf6d2dd2df192122aec07cf959fbfecb2536d5a2",
+  "extracted_with": "pdftotext -layout through store_text.py, from the stored PDF beside it (the August 2026 version)",
+  "fetched_from": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/",
+  "page": "PDF",
+  "locator": "the statement of Fact 2",
+  "quote": "Employment of young workers in AI-exposed jobs now stands 19% below where it would be had it kept pace with that of their less-exposed peers",
+  "ref": "Brynjolfsson 2026",
+  "title": "Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence",
+  "values": {
+   "pct": 19
+  }
+ },
+ "cps_file": {
+  "doc": "sources/census-cps/cpsjan26.txt",
+  "sha256": "61422b04881842612ae2e7da44d323b9736a93953836d7406333de7b1f00b535",
+  "extracted_with": "pdftotext -layout through store_text.py, from the stored PDF beside it",
+  "fetched_from": "https://www2.census.gov/programs-surveys/cps/techdocs/cpsjan26.pdf",
+  "page": "PDF page 2 (printed page 1-1)",
+  "locator": "Attachment 1 Abstract, the opening citation of the data file",
+  "quote": "Current Population Survey, January 2026: Displaced Worker, Employee Tenure, and Occupational Mobility Supplement [machine-readable data file]",
+  "ref": "U.S. Census Bureau 2026",
+  "title": "Current Population Survey, January 2026",
+  "values": {
+   "year": 2026
+  }
+ },
+ "cps_full_time_hours": {
+  "doc": "sources/census-cps/cpsjan26.txt",
+  "sha256": "61422b04881842612ae2e7da44d323b9736a93953836d7406333de7b1f00b535",
+  "extracted_with": "pdftotext -layout through store_text.py, from the stored PDF beside it",
+  "fetched_from": "https://www2.census.gov/programs-surveys/cps/techdocs/cpsjan26.pdf",
+  "page": "PDF page 121 (printed page 7-9)",
+  "locator": "Attachment 7 Supplement Record Layout, entry PESD19 (locations 1035 to 1036), the question on usual weekly hours on the lost job; the build counts a lost job as full time when PESD19 is 1 (Yes)",
+  "quote": "Did you usually work 35 hours or more per",
+  "ref": "U.S. Census Bureau 2026",
+  "title": "Current Population Survey, January 2026",
+  "values": {
+   "hours": 35
+  }
+ }
+}

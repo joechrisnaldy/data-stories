@@ -1,0 +1,88 @@
+{
+ "round": 2,
+ "read": [
+  {
+   "sentence": "Older long-tenured displaced workers were not unemployed less often.",
+   "kind": "sentence",
+   "cut_of": null,
+   "verdict": "CONFIRMED",
+   "evidence": "I recomputed from the raw data/cps_jan26pub.csv and cps_jan26rep.csv with my own code (final-read/code/cps_age.py). Long-tenured displaced workers (PRDISPWK 1, PTSD18TN >= 300) aged 55 to 64 had an unemployed share of 27.56 percent over 148 labour-force records, with a 95 percent interval of 20.0 to 35.1. Those aged 25 to 54 had 19.87 percent over 425 records, with an interval of 15.8 to 24.0. So the older group was indeed not unemployed less often. Adding 'long-tenured' makes the sentence match the figures it introduces: displaced workers of any tenure aged 55 to 64 come to 26.8 percent over 244 records, a different group. Without the change, the reader would come straight from the preceding any-tenure paragraph without being told the group had switched. Dropping 'either' leaves nothing dangling, because the next sentence names the comparison group. The middle panel of chart aj-2, whose legend reads 'Displaced, long tenure', shows 27.6 against 19.9, and the published mdx line 62 carries the same wording.",
+   "date": "2026-12-20",
+   "seq": 4
+  },
+  {
+   "sentence": "Among those aged 55 to 64, 27.6 percent were unemployed (148 in the sample), against 19.9 percent of those aged 25 to 54 (425), though here the intervals overlap.",
+   "kind": "sentence",
+   "cut_of": "Among those aged 55 to 64, 27.6 percent were unemployed (148 in the sample), against 19.9 percent of those aged 25 to 54 (425), though here too the intervals overlap.",
+   "verdict": "CONFIRMED",
+   "evidence": "The intervals do overlap: 15.8 to 24.0 for ages 25 to 54 and 20.0 to 35.1 for ages 55 to 64, recomputed with 160 SDR replicate weights (factor 4/160). The whiskers in the middle panel of chart aj-2 show the same overlap. The paired-replicate interval of the 7.7-point gap is -0.8 to 16.2 and includes zero, so the hedge does not understate a real difference. Removing 'too' only cuts the backward link to paragraph 43's overlap. 'Here' now reads as this age comparison, and it contrasts correctly with the preceding paragraph, whose any-tenure gap has an interval of 2.8 to 17.4 that excludes zero. The figures 27.6, 148, 19.9 and 425 are unchanged and match my recomputation.",
+   "date": "2026-12-20",
+   "seq": 4
+  },
+  {
+   "sentence": "Occupations that need a master's or doctoral degree sit below the bachelor's level.",
+   "kind": "sentence",
+   "cut_of": null,
+   "verdict": "CONFIRMED",
+   "evidence": "I recomputed from the raw files with my own code (final-read/code/exposure.py). The inputs were: the eloundou_occ_level.csv human beta, using the .00 row, else the mean of the children, plus the hybrid bridge; Table 5.4 entry education from ep_education.xlsx; and the shared MB3-2019/2025 detailed codes, weighted by 2025 employment. That gives 758 codes, 717 of them scored. The weighted means are bachelor's 43.85 percent, master's 38.30 percent and doctoral or professional 41.35 percent, so both higher levels sit below the bachelor's level. Chart aj-3 shows 44, 38 and 41. 'The bachelor's level' refers back to 'the bachelor's entry level' two sentences earlier, so it now names the referent that the old 'it' left ambiguous with 'staircase'. The next sentence still holds: unweighted, bachelor's is 45.80 and master's 45.78, both 46. The published mdx line 75 matches.",
+   "date": "2026-12-20",
+   "seq": 4
+  },
+  {
+   "sentence": "[README.md] | File | What it is | |---|---| | `profile_data.py` | checks each data file against its recorded hash | | `occupations.py` | the shared occupation sample: the start and end OEWS years matched by occupation code, with entry education and exposure scores, each dropped code listed with its reason | | `displaced.py` | the displaced-worker groups from the CPS supplement, with replicate-weight standard errors | | `education_mix.py` | employment by education level for Indonesia and the United States from ILOSTAT | | `build_analysis.py` | computes the figures the post states into `results.json`, each with its n and sample id | | `make_charts.py` | draws the charts in `charts/` from `results.json` | | `store_text.py` | writes the plain-text copy of each stored source document that the gate's source check reads | | `test_*.py` | the tests: `python3 -m unittest` | | `sources/` | the stored source documents and their text copies, kept out of the repository | | `docs/` | the design, the dataset vet, the provenance audit and the source records |",
+   "kind": "sentence",
+   "cut_of": "[README.md] | File | What it is | |---|---| | `profile_data.py` | checks each data file against its recorded hash; run alone, it prints each file's shape | | `occupations.py` | the shared occupation sample: the start and end OEWS years matched by occupation code, with entry education and exposure scores, each dropped code listed with its reason | | `displaced.py` | the displaced-worker groups from the CPS supplement, with replicate-weight standard errors | | `education_mix.py` | employment by education level for Indonesia and the United States from ILOSTAT | | `build_analysis.py` | computes the figures the post states into `results.json`, each with its n and sample id | | `make_charts.py` | draws the charts in `charts/` from `results.json` | | `store_text.py` | writes the plain-text copy of each stored source document that the gate's source check reads | | `test_*.py` | the tests: `python3 -m unittest` | | `sources/` | the stored source documents and their text copies, kept out of the repository | | `docs/` | the design, the dataset vet, the provenance audit and the source records |",
+   "verdict": "CONFIRMED",
+   "evidence": "What remains is true. In profile_data.py, path() raises DataMismatch when a file's SHA-256 differs from the hash recorded in FILES, and main() runs that check over all 13 data files. The removed clause ('run alone, it prints each file's shape') was the weaker claim: main() prints each file's byte size and then the occupation and displaced profiles, not shapes. Cutting it therefore removes no supported fact. README.md line 9 now matches docs/README.src.md line 9 exactly. I spot-checked the rest of the table and found nothing contradicted: sources/ is gitignored (.gitignore:17 '*/sources/', 0 tracked files), store_text.py writes the text copies the gate reads, and the test files use unittest.",
+   "date": "2026-12-20",
+   "seq": 4
+  },
+  {
+   "sentence": "Older displaced workers were not unemployed less often either.",
+   "kind": "deletion",
+   "cut_of": null,
+   "verdict": "CONFIRMED",
+   "evidence": "The deletion is safe. The sentence was replaced in the same paragraph by 'Older long-tenured displaced workers were not unemployed less often.' (row 10925), which keeps the claim and narrows it correctly to the long-tenured group behind the 27.6 percent (148) and 19.9 percent (425) figures, both recomputed from the raw CPS files. No other surface depended on its wording. 'Either' appears in no other sentence that linked to it, and the published mdx line 62 carries the replacement, not the deleted sentence.",
+   "date": "2026-12-20",
+   "seq": 4
+  },
+  {
+   "sentence": "Occupations that need a master's or doctoral degree sit below it.",
+   "kind": "deletion",
+   "cut_of": null,
+   "verdict": "CONFIRMED",
+   "evidence": "The deletion is safe. It was replaced by 'Occupations that need a master's or doctoral degree sit below the bachelor's level.' (row 34403). The claim is the same, but the replacement names the referent the old 'it' left ambiguous, since 'it' followed 'It is not a staircase'. The claim still holds against the raw data: weighted beta is 43.85 for bachelor's, 38.30 for master's and 41.35 for doctoral, and chart aj-3 shows 44, 38 and 41. The published mdx line 75 carries the replacement, and no other surface quoted the deleted sentence.",
+   "date": "2026-12-20",
+   "seq": 4
+  }
+ ],
+ "accepted": [
+  {
+   "item": "Older long-tenured displaced workers were not unemployed less often.",
+   "kind": "sentence",
+   "cut_of": null,
+   "sha": null,
+   "owner": "Accept the wording (Recommended): 'Older long-tenured displaced workers were not unemployed less often.' (AskUserQuestion, 2026-12-20)",
+   "date": "2026-12-20",
+   "seq": 1
+  },
+  {
+   "item": "Occupations that need a master's or doctoral degree sit below the bachelor's level.",
+   "kind": "sentence",
+   "cut_of": null,
+   "sha": null,
+   "owner": "Accept the wording (Recommended): 'sit below the bachelor's level.' (AskUserQuestion, 2026-12-20)",
+   "date": "2026-12-20",
+   "seq": 2
+  },
+  {
+   "item": "charts/aj-3-exposure.png",
+   "kind": "chart",
+   "cut_of": null,
+   "sha": "77f0be1145880ee0a24585d5386cb18d0fe9a124a84f92c1b8bf4aec7d5b62c5",
+   "owner": "Accept this chart (Recommended): chart 3 without the Some college, no degree bar, with the note saying it is not shown (AskUserQuestion, 2026-12-20)",
+   "date": "2026-12-20",
+   "seq": 3
+  }
+ ]
+}

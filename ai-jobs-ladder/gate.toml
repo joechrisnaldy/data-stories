@@ -1,0 +1,70 @@
+# Gate configuration for Post 34. Run from Projects/analytics-blog:  python3 -m gate ai-jobs-ladder
+# The slug is provisional until the title is set at drafting (step 6); the mdx line is added at step 8.
+[post]
+slug = "they-say-ai-will-make-new-jobs"
+source = "draft/they-say-ai-will-make-new-jobs.src.md"
+rendered = "draft/they-say-ai-will-make-new-jobs.md"
+results = "results.json"
+sources = "docs/sources.json"
+build = ["build_analysis.py"]
+charts = "make_charts.py"
+chart_dir = "charts"
+docx = "draft/they-say-ai-will-make-new-jobs.docx"
+mdx = "../../joechrisnaldy-portfolio/site/src/content/blog/they-say-ai-will-make-new-jobs.mdx"
+extra = [["docs/README.src.md", "README.md"], ["docs/data-README.src.md", "data/README.md"]]
+
+# ---------------------------------------------------------------------------------------------------
+# [allow]: words or digits that are not results. Every entry says why. Stale entries fail the gate.
+[allow]
+"May 2022, the earlier end year" = "data/README.md names the OEWS May 2022 national release, the robustness check's earlier end year (results.json robustness.end_2022.end_key = oews_2022); no result holds that year as a number"
+"May 2020 research estimates recalculated with the MB3 method" = "data/README.md names the OEWS May 2020 MB3 research estimates file (oes_mb3_2020a.zip), used to rank the pandemic falls (results.json robustness.drop_pandemic_fallers.rule names oews_mb3_2020); no result holds that year as a number"
+"MB3 method" = "the name of BLS's model-based estimation method for OEWS (sources/bls-oews/oes_ques.txt: 'a new model-based estimation method called MB3'); a name, not a quantity"
+"Standard Occupational Classification 2018" = "the edition name of the SOC system whose direct match title file data/README.md lists (sources/bls-oews/soc_2018.txt); a name, not a quantity"
+"January 2026" = "data/README.md names the reference month of the CPS Displaced Worker Supplement file it lists (sources/census-cps/cpsjan26.txt, file title 'Current Population Survey, January 2026')"
+"CC BY 4.0" = "the name of the licence ILOSTAT data are published under (sources/ilostat/rights-and-permissions.txt); a name, not a quantity"
+"55 to 64" = "the age group of the CPS comparison, emitted as the key displaced.by_age.55_to_64 in results.json and drawn as a bar label in chart 2; the build emits no numeric bounds for it"
+"aged 22 to 25" = "the age band Brynjolfsson, Chandar and Chen (2026) call young workers, from the abstract of the stored August 2026 version (sources/canaries/Canaries_August2026.txt, PDF page 1: 'young workers (ages 22' then an en dash then '25)'; docs/provenance-audit.md section 4, entry on young workers defined as ages 22 to 25); a category the study defines, not a result, and not bound through docs/sources.json because every prose instance in the stored copy joins the two ages with an en dash"
+
+# ---------------------------------------------------------------------------------------------------
+# [claims]: every universal, superlative or causal word sits inside a phrase naming its licence.
+[claims]
+"Displaced means the worker lost or left a job because the plant or company closed or moved" = "chart 2's note quotes BLS's definition of a displaced worker: sources/bls-dws/disp.txt, Technical Note ('lost or left jobs because their plant or company closed or moved, there was insufficient work for them to do, or their position or shift was abolished'); the cause is BLS's survey category, not a claim of this post"
+"lost or left jobs because their plant or company closed or moved" = "the body quotes BLS's definition of a displaced worker verbatim, in quotation marks and cited (U.S. Bureau of Labor Statistics, 2026c): sources/bls-dws/disp.txt, Technical Note, 'Concepts and questions' ('Displaced workers are wage and salary workers 20 years of age and over who lost or left jobs because their plant or company closed or moved, there was insufficient work for them to do, or their position or shift was abolished'); the cause is BLS's survey category, not a claim of this post"
+
+# ---------------------------------------------------------------------------------------------------
+# [pairs]: a paragraph that sets figures from different samples side by side, with the reason.
+[pairs]
+"The cashiers and telemarketers my article named" = {reason = "each figure is the national OEWS employment of one occupation code (n = 1 by construction, results.json named.cashiers and named.telemarketers); there is no sample of records whose size could be shown", paths = ["named.cashiers", "named.telemarketers"]}
+"I wrote that first article in Indonesian" = {reason = "each share is a national ILOSTAT aggregate for one country; n in results.json counts the level rows used per country, not people, so there is no sample size to show", paths = ["education_mix.IDN", "education_mix.USA"]}
+"Back then I ended my article on Kasparov" = {reason = "the close restates figures already given with their n: the paragraph opening 'Among long-tenured displaced workers aged' shows the n of both unemployed shares, and the paragraph opening 'Getting a job back' shows the n of the earnings share", paths = ["displaced.by_age.25_to_54.unemployed_share.displaced", "displaced.by_age.25_to_54.unemployed_share.not_displaced", "displaced.earnings.total"]}
+
+# ---------------------------------------------------------------------------------------------------
+# [published]: a template for every text field of the live MDX front matter, and alt text per chart.
+[published]
+seoTitle = "Will AI Create New Jobs? Can Displaced Workers Reach Them?"
+excerpt = "AI may well create new jobs. I checked on US data whether the people who lose theirs can reach them: of jobs added in growing occupations, {{main_test.added_ba_plus_share:pct1}} percent typically needed a bachelor's degree or more, against {{main_test.lost_ba_plus_share:pct1}} percent of jobs lost, and a degree did not shield long-tenured displaced workers aged {{displaced.age_prime.from:int}} to {{displaced.age_prime.to:int}}."
+metaDescription = "Of US jobs added in growing occupations, May {{close.start_year:year}} to May {{close.end_year:year}}, {{main_test.added_ba_plus_share:pct1}} percent typically needed a bachelor's degree or more; of jobs lost, {{main_test.lost_ba_plus_share:pct1}} percent."
+"alt:aj-1-jobs-added-lost.png" = "Horizontal bars by typical entry education of US jobs added in growing occupations and jobs lost in shrinking ones, May {{close.start_year:year}} to May {{close.end_year:year}}, across {{main_test.n:int}} occupations: occupations entered with a bachelor's degree added {{main_test.by_entry.Bachelor's degree.added:int}} jobs and lost {{main_test.by_entry.Bachelor's degree.lost:int}}."
+"alt:aj-2-displaced.png" = "Bars comparing long-tenured displaced US workers with workers who were not displaced: the displaced were unemployed far more often at each schooling level (ages {{displaced.age_prime.from:int}} to {{displaced.age_prime.to:int}}) and in each age group, and displaced workers aged {{displaced.age_prime.from:int}} to {{displaced.age_prime.to:int}} with a bachelor's degree or more were not unemployed less often than those with high school or less, their intervals overlapping. Of long-tenured displaced workers, ages combined, who lost a full-time wage and salary job, now work full time in such a job and reported weekly pay on the lost job, {{displaced.earnings.total.share:pct0}} percent earned as much or more than before."
+"alt:aj-3-exposure.png" = "Horizontal bars of the employment-weighted mean AI exposure score by typical entry education, peaking at the bachelor's level at {{exposure.by_level.Bachelor's degree.weighted.beta:pct0}} percent, against {{exposure.by_level.High school diploma or equivalent.weighted.beta:pct0}} percent for a high school diploma."
+"alt:aj-4-indonesia-us.png" = "Stacked bars of employed people by education held in {{education_mix.year:year}}, built from {{education_mix.IDN.n&education_mix.USA.n:words}} ILOSTAT figures per country (the aggregate education levels and the detailed tertiary levels within the advanced level): {{education_mix.IDN.bachelor_plus:pct1}} percent of employed people in Indonesia and {{education_mix.USA.bachelor_plus:pct1}} percent in the United States held a bachelor's degree or more."
+
+# ---------------------------------------------------------------------------------------------------
+# [seo]: the target search, pasted from suggest_searches.py (data-story step 6).
+[seo]
+prefix = "will ai create new jobs"
+autocomplete = [
+  "will ai create new jobs",
+  "will ai create new jobs reddit",
+  "will ai create more jobs",
+  "will ai create more jobs than it destroys",
+  "will ai create more jobs than it replaces",
+  "will ai create more jobs than it eliminates",
+  "will ai create more jobs or take them away",
+  "does ai create new jobs",
+  "will ai create more jobs or destroy them",
+  "will ai create more jobs than it takes",
+]
+checked = "2026-12-20"
+query = "will ai create new jobs"
+keywords = ["AI", "create new jobs"]
