@@ -1,0 +1,33 @@
+{
+ "cnbc_none_yet": {
+  "doc": "sources/scen-cnbc/cnbc-20261223.txt",
+  "sha256": "89ab100cf8a5e8ff668abbf8280ff07153262a31f41495ab96c499708abf3ce6",
+  "extracted_with": "store_text.py (markup removed, the page title written as the first line) from the stored page beside it",
+  "fetched_from": "https://www.cnbcindonesia.com/news/20261223184156-4-796930/harga-bbm-subsidi-naik-di-2027-ini-kata-airlangga",
+  "page": "web page",
+  "locator": "the minister's answer about a subsidised fuel rise next year",
+  "quote": "\"Belum ada, sampai jam ini belum ada,\" katanya saat ditanya mengenai kemungkinan kenaikan harga BBM subsidi tahun depan kepada awak media di kantornya pada Rabu (23/12/2026).",
+  "ref": "Andrianto 2026",
+  "title": "Harga BBM subsidi naik di 2027? Ini kata Airlangga",
+  "values": {
+   "day": 23,
+   "month": 12,
+   "year": 2026
+  }
+ },
+ "pertalite_2022": {
+  "doc": "sources/pet-esdm/esdm-20220903-price-rise.txt",
+  "sha256": "6fa9f48a12300fb879b6b6cf8f8c6ec77071715b60cccbe5ab3b8c812854ac96",
+  "extracted_with": "store_text.py (markup removed, the page title written as the first line) from the stored page beside it",
+  "fetched_from": "https://esdm.go.id/id/media-center/arsip-berita/pengalihan-subsidi-bbm-demi-subsidi-tepat-sasaran-dan-antisipasi-gejolak-minyak-dunia",
+  "page": "web page",
+  "locator": "the announcement of the new Pertalite price",
+  "quote": "tanggal 3 September 2022",
+  "ref": "Kementerian Energi dan Sumber Daya Mineral 2022",
+  "title": "Pengalihan subsidi BBM",
+  "values": {
+   "day": 3,
+   "year": 2022
+  }
+ }
+}

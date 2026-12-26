@@ -1,0 +1,2908 @@
+{
+  "cpi": {
+    "after_last_pay_year": {
+      "from": 2024,
+      "high_pct": 1.9133344329508084,
+      "low_pct": 1.9133341473923204,
+      "n": 2,
+      "rise_pct": 1.9133344329508104,
+      "sample": "3c670d64a979",
+      "to": 2025
+    },
+    "latest": {
+      "month": "2026-11",
+      "n": 1,
+      "sample": "754e215abe29",
+      "yoy_pct": 3.01
+    },
+    "rebasings": [
+      "2004-01",
+      "2008-06",
+      "2014-01",
+      "2020-01",
+      "2024-01"
+    ],
+    "windows": {
+      "2004_2024": {
+        "bis": {
+          "from": 2004,
+          "n": 21,
+          "rise_pct": 181.51353335652948,
+          "sample": "2a4fd82180a9",
+          "to": 2024
+        },
+        "seki_a": {
+          "from": 2004,
+          "n": 21,
+          "rise_pct": 183.56547874061567,
+          "sample": "4c63de319bce",
+          "to": 2024
+        },
+        "seki_b": {
+          "from": 2004,
+          "n": 21,
+          "rise_pct": 179.03211905784005,
+          "sample": "779722bd5919",
+          "to": 2024
+        }
+      },
+      "2017_2024": {
+        "bis": {
+          "from": 2017,
+          "n": 8,
+          "rise_pct": 21.824865325118914,
+          "sample": "dbe3249f5fc3",
+          "to": 2024
+        },
+        "seki_a": {
+          "from": 2017,
+          "n": 8,
+          "rise_pct": 21.609721932214594,
+          "sample": "6717712e134c",
+          "to": 2024
+        },
+        "seki_b": {
+          "from": 2017,
+          "n": 8,
+          "rise_pct": 21.80075550435759,
+          "sample": "c711423c4ec7",
+          "to": 2024
+        }
+      },
+      "2021_2024": {
+        "bis": {
+          "from": 2021,
+          "n": 4,
+          "rise_pct": 10.56419583071236,
+          "sample": "c3a3eb5ebb4c",
+          "to": 2024
+        },
+        "seki_a": {
+          "from": 2021,
+          "n": 4,
+          "rise_pct": 10.38687703070452,
+          "sample": "330bc88510d4",
+          "to": 2024
+        },
+        "seki_b": {
+          "from": 2021,
+          "n": 4,
+          "rise_pct": 10.673395170324639,
+          "sample": "f6061dd79e9c",
+          "to": 2024
+        }
+      }
+    }
+  },
+  "energy": {
+    "dropped": {
+      "petrol_rows": {
+        "confirmation": {
+          "n": 10,
+          "reason": "not a price step: it shows the price still in force"
+        },
+        "not_yet_leading": {
+          "n": 8,
+          "reason": "replaced by a later step before Pertalite became the best-selling petrol"
+        },
+        "other_area": {
+          "n": 7,
+          "reason": "not the product and area the petrol line uses"
+        }
+      },
+      "years": {
+        "reason": "outside 2015 to 2024, the years of the petrol and electricity lines",
+        "years": [
+          2025,
+          2026
+        ]
+      }
+    },
+    "electricity": {
+      "rounding": "kWh for 2015 and 2016 are rounded to the nearest ten, changes from those years to a whole percent, and their tariff and median kWh are withheld: some of the months behind them are documented only by PLN, whose terms do not allow publishing them",
+      "series": [
+        {
+          "kwh_mean": 1330,
+          "kwh_median": null,
+          "tariff": null,
+          "year": 2015
+        },
+        {
+          "kwh_mean": 1510,
+          "kwh_median": null,
+          "tariff": null,
+          "year": 2016
+        },
+        {
+          "kwh_mean": 1659,
+          "kwh_median": 1261,
+          "tariff": 1467.28,
+          "year": 2017
+        },
+        {
+          "kwh_mean": 1681,
+          "kwh_median": 1297,
+          "tariff": 1467.28,
+          "year": 2018
+        },
+        {
+          "kwh_mean": 1765,
+          "kwh_median": 1363,
+          "tariff": 1467.28,
+          "year": 2019
+        },
+        {
+          "kwh_mean": 1752,
+          "kwh_median": 1368,
+          "tariff": 1461.635,
+          "year": 2020
+        },
+        {
+          "kwh_mean": 1738,
+          "kwh_median": 1384,
+          "tariff": 1444.7,
+          "year": 2021
+        },
+        {
+          "kwh_mean": 1862,
+          "kwh_median": 1455,
+          "tariff": 1444.7,
+          "year": 2022
+        },
+        {
+          "kwh_mean": 1923,
+          "kwh_median": 1555,
+          "tariff": 1444.7,
+          "year": 2023
+        },
+        {
+          "kwh_mean": 1981,
+          "kwh_median": 1594,
+          "tariff": 1444.7,
+          "year": 2024
+        }
+      ],
+      "windows": {
+        "2015_2017": {
+          "crosses": [
+            2016
+          ],
+          "from": 2015,
+          "n": 3,
+          "rise_pct": 25.0,
+          "sample": "99ff9f88d602",
+          "starts_on_pooled_year": false,
+          "to": 2017
+        },
+        "2015_2024": {
+          "crosses": [
+            2016,
+            2021
+          ],
+          "from": 2015,
+          "n": 10,
+          "rise_pct": 49.0,
+          "sample": "7445eab07701",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2017_2020": {
+          "crosses": [],
+          "from": 2017,
+          "n": 4,
+          "rise_pct": 5.658132846044619,
+          "sample": "792114bbabcc",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "from": 2017,
+          "n": 8,
+          "rise_pct": 19.405498237974708,
+          "sample": "b7f3361598cc",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2021_2024": {
+          "crosses": [],
+          "from": 2021,
+          "n": 4,
+          "rise_pct": 13.925669796213256,
+          "sample": "d24cfe2e323b",
+          "starts_on_pooled_year": true,
+          "to": 2024
+        }
+      },
+      "windows_median": {
+        "2017_2020": {
+          "crosses": [],
+          "from": 2017,
+          "heaped_ends": [
+            2020
+          ],
+          "n": 4,
+          "rise_pct": 8.470626541281366,
+          "sample": "65c8c95a0eaf",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "from": 2017,
+          "heaped_ends": [],
+          "n": 8,
+          "rise_pct": 26.342781285576475,
+          "sample": "48d8abb27454",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2021_2024": {
+          "crosses": [],
+          "from": 2021,
+          "heaped_ends": [
+            2021
+          ],
+          "n": 4,
+          "rise_pct": 15.126956349999992,
+          "sample": "2f3772393d16",
+          "starts_on_pooled_year": true,
+          "to": 2024
+        }
+      },
+      "within_segments": {
+        "n": 8,
+        "rise_pct": 20.371735539029135,
+        "sample": "b7f3361598cc",
+        "segments": [
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ]
+      },
+      "within_segments_median": {
+        "n": 8,
+        "rise_pct": 24.8789308707525,
+        "sample": "48d8abb27454",
+        "segments": [
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ]
+      },
+      "within_segments_without_pooled_starts": {
+        "n": 7,
+        "rise_pct": 12.383157063464555,
+        "sample": "e38b08b3c0f7",
+        "segments": [
+          [
+            2017,
+            2020
+          ],
+          [
+            2022,
+            2024
+          ]
+        ]
+      }
+    },
+    "heesi_check": {
+      "series": [
+        {
+          "heesi_gasoline_per_litre": 7214.445,
+          "heesi_household_per_kwh": 836.745,
+          "kwh_mean": 2172.74475497314,
+          "petrol_price": 7199.178082191781,
+          "year": 2015
+        },
+        {
+          "heesi_gasoline_per_litre": 6579.2474999999995,
+          "heesi_household_per_kwh": 843.4879999999999,
+          "kwh_mean": 2520.004624843507,
+          "petrol_price": 6578.142076502732,
+          "year": 2016
+        },
+        {
+          "heesi_gasoline_per_litre": 6468.525,
+          "heesi_household_per_kwh": 1056.199,
+          "kwh_mean": 2304.2066428769576,
+          "petrol_price": 7453.561643835616,
+          "year": 2017
+        },
+        {
+          "heesi_gasoline_per_litre": 6468.525,
+          "heesi_household_per_kwh": 1102.174,
+          "kwh_mean": 2237.2591941018386,
+          "petrol_price": 7749.86301369863,
+          "year": 2018
+        },
+        {
+          "heesi_gasoline_per_litre": 6468.525,
+          "heesi_household_per_kwh": 1099.109,
+          "kwh_mean": 2355.8288841234125,
+          "petrol_price": 7651.643835616438,
+          "year": 2019
+        },
+        {
+          "heesi_gasoline_per_litre": 6468.525,
+          "heesi_household_per_kwh": 991.834,
+          "kwh_mean": 2582.5994390190294,
+          "petrol_price": 7650.0,
+          "year": 2020
+        },
+        {
+          "heesi_gasoline_per_litre": 6468.525,
+          "heesi_household_per_kwh": 1023.71,
+          "kwh_mean": 2453.3394369499174,
+          "petrol_price": 7650.0,
+          "year": 2021
+        },
+        {
+          "heesi_gasoline_per_litre": 9999.99,
+          "heesi_household_per_kwh": 1128.533,
+          "kwh_mean": 2383.6562032302118,
+          "petrol_price": 8422.602739726028,
+          "year": 2022
+        },
+        {
+          "heesi_gasoline_per_litre": 9999.99,
+          "heesi_household_per_kwh": 1156.118,
+          "kwh_mean": 2402.9803238077775,
+          "petrol_price": 10000.0,
+          "year": 2023
+        },
+        {
+          "heesi_gasoline_per_litre": 9999.99,
+          "heesi_household_per_kwh": 1164.087,
+          "kwh_mean": 2457.9369428573636,
+          "petrol_price": 10000.0,
+          "year": 2024
+        }
+      ],
+      "windows": {
+        "2015_2024": {
+          "crosses": [
+            2016,
+            2021
+          ],
+          "from": 2015,
+          "n": 10,
+          "rise_pct": 13.125894665328474,
+          "sample": "d468f445c9c1",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "from": 2017,
+          "n": 8,
+          "rise_pct": 6.67172366921325,
+          "sample": "e503e8d8fc78",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2021_2024": {
+          "crosses": [],
+          "from": 2021,
+          "n": 4,
+          "rise_pct": 0.1873978723939659,
+          "sample": "b39c0f304159",
+          "starts_on_pooled_year": true,
+          "to": 2024
+        }
+      }
+    },
+    "petrol": {
+      "fuel_switch_year": 2017,
+      "national_price_from": 2022,
+      "series": [
+        {
+          "fuel": "premium_ron88",
+          "litres_mean": 252.53345440879858,
+          "litres_median": 173.5385524203676,
+          "price": 7199.178082191781,
+          "year": 2015
+        },
+        {
+          "fuel": "premium_ron88",
+          "litres_mean": 323.12978897075925,
+          "litres_median": 250.05264600099682,
+          "price": 6578.142076502732,
+          "year": 2016
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 326.5151438054805,
+          "litres_median": 248.3293565473893,
+          "price": 7453.561643835616,
+          "year": 2017
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 318.1796775815746,
+          "litres_median": 245.48552453600593,
+          "price": 7749.86301369863,
+          "year": 2018
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 338.3995367044417,
+          "litres_median": 261.3817426643035,
+          "price": 7651.643835616438,
+          "year": 2019
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 334.83789960784316,
+          "litres_median": 261.437908496732,
+          "price": 7650.0,
+          "year": 2020
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 328.301714379085,
+          "litres_median": 261.437908496732,
+          "price": 7650.0,
+          "year": 2021
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 319.38282845897373,
+          "litres_median": 249.5041481759779,
+          "price": 8422.602739726028,
+          "year": 2022
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 277.81288059999997,
+          "litres_median": 224.61181889999997,
+          "price": 10000.0,
+          "year": 2023
+        },
+        {
+          "fuel": "pertalite_ron90",
+          "litres_mean": 286.1252442,
+          "litres_median": 230.25391269999997,
+          "price": 10000.0,
+          "year": 2024
+        }
+      ],
+      "windows": {
+        "2015_2017": {
+          "crosses": [
+            2016
+          ],
+          "crosses_fuel_switch": true,
+          "from": 2015,
+          "n": 3,
+          "rise_pct": 29.295797489437224,
+          "sample": "88e83169f746",
+          "starts_on_pooled_year": false,
+          "to": 2017
+        },
+        "2015_2024": {
+          "crosses": [
+            2016,
+            2021
+          ],
+          "crosses_fuel_switch": true,
+          "from": 2015,
+          "n": 10,
+          "rise_pct": 13.301916718259188,
+          "sample": "6fa0a2e8b2bc",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2017_2020": {
+          "crosses": [],
+          "crosses_fuel_switch": false,
+          "from": 2017,
+          "n": 4,
+          "rise_pct": 2.5489647142739917,
+          "sample": "24034bd789df",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "crosses_fuel_switch": false,
+          "fall_pct": 12.369992746658797,
+          "from": 2017,
+          "n": 8,
+          "sample": "ecb0ec80084f",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2021_2024": {
+          "crosses": [],
+          "crosses_fuel_switch": false,
+          "fall_pct": 12.846862605896868,
+          "from": 2021,
+          "n": 4,
+          "sample": "b7b9381f042c",
+          "starts_on_pooled_year": true,
+          "to": 2024
+        }
+      },
+      "windows_early_2017": {
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "crosses_fuel_switch": false,
+          "fall_pct": 12.250814261853398,
+          "from": 2017,
+          "n": 8,
+          "sample": "ecb0ec80084f",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        }
+      },
+      "windows_median": {
+        "2015_2017": {
+          "crosses": [
+            2016
+          ],
+          "crosses_fuel_switch": true,
+          "from": 2015,
+          "heaped_ends": [],
+          "n": 3,
+          "rise_pct": 43.09751526903007,
+          "sample": "98f45c9c1f78",
+          "starts_on_pooled_year": false,
+          "to": 2017
+        },
+        "2015_2024": {
+          "crosses": [
+            2016,
+            2021
+          ],
+          "crosses_fuel_switch": true,
+          "from": 2015,
+          "heaped_ends": [],
+          "n": 10,
+          "rise_pct": 32.6817064500164,
+          "sample": "11d4a6c5a468",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2017_2020": {
+          "crosses": [],
+          "crosses_fuel_switch": false,
+          "from": 2017,
+          "heaped_ends": [
+            2020
+          ],
+          "n": 4,
+          "rise_pct": 5.278696055752544,
+          "sample": "a89c3e97e5c0",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "crosses_fuel_switch": false,
+          "fall_pct": 7.278818782724121,
+          "from": 2017,
+          "heaped_ends": [],
+          "n": 8,
+          "sample": "5471543a966d",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2021_2024": {
+          "crosses": [],
+          "crosses_fuel_switch": false,
+          "fall_pct": 11.927878392250003,
+          "from": 2021,
+          "heaped_ends": [
+            2021
+          ],
+          "n": 4,
+          "sample": "62844181ddca",
+          "starts_on_pooled_year": true,
+          "to": 2024
+        }
+      },
+      "within_segments": {
+        "fall_pct": 10.625359886338448,
+        "n": 8,
+        "sample": "ecb0ec80084f",
+        "segments": [
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ]
+      },
+      "within_segments_median": {
+        "fall_pct": 7.278818782724117,
+        "n": 8,
+        "sample": "5471543a966d",
+        "segments": [
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ]
+      },
+      "within_segments_without_pooled_starts": {
+        "fall_pct": 8.12953935907067,
+        "n": 7,
+        "sample": "a1b395afe500",
+        "segments": [
+          [
+            2017,
+            2020
+          ],
+          [
+            2022,
+            2024
+          ]
+        ]
+      }
+    }
+  },
+  "later_pay": {
+    "august": {
+      "cpi_high_pct": 5.5723175561003035,
+      "cpi_low_pct": 5.572317218796741,
+      "cpi_rise_pct": 5.5723175561003035,
+      "from": 2024,
+      "pay_ahead": false,
+      "pay_rise_pct": 4.692380000000007,
+      "to": 2026
+    },
+    "february": {
+      "cpi_high_pct": 4.659973479825719,
+      "cpi_low_pct": 4.659973397266559,
+      "cpi_rise_pct": 4.659973479825719,
+      "from": 2024,
+      "pay_ahead": true,
+      "pay_rise_pct": 8.223684210526304,
+      "to": 2026
+    }
+  },
+  "proposal": {
+    "average_price": 11750.0,
+    "price_after_both": 12000,
+    "price_after_step1": 11000,
+    "price_now": 10000,
+    "step1_month": 1,
+    "step1_rise": 1000,
+    "step2_month": 4,
+    "step2_rise": 1000,
+    "total_rise": 2000
+  },
+  "raises": {
+    "mean": {
+      "by_segment": {
+        "2004_2007": {
+          "highest_pct": 17.002772560636757,
+          "lowest_pct": 1.2819879472548479,
+          "n": 3,
+          "rise_pct": 8.026836794537928,
+          "sample": "30601e4656ed"
+        },
+        "2008_2012": {
+          "highest_pct": 14.566871232614819,
+          "lowest_pct": -3.019924367319471,
+          "n": 4,
+          "rise_pct": 5.808734581593189,
+          "sample": "b4dc570b47e7"
+        },
+        "2013_2015": {
+          "highest_pct": 8.159140166976876,
+          "lowest_pct": 6.702298000005014,
+          "n": 2,
+          "rise_pct": 7.430719083490945,
+          "sample": "aff6323f7ce2"
+        },
+        "2017_2020": {
+          "highest_pct": 5.006949665446148,
+          "lowest_pct": -1.0737519917394134,
+          "n": 3,
+          "rise_pct": 1.3209579268766314,
+          "sample": "7c145c32fbda"
+        },
+        "2021_2024": {
+          "highest_pct": 7.108341395902684,
+          "lowest_pct": 2.9920727872831288,
+          "n": 3,
+          "rise_pct": 3.2748321223691423,
+          "sample": "11ae14d7c4e0"
+        }
+      },
+      "highest_pct": 17.002772560636757,
+      "lowest_pct": -3.019924367319471,
+      "n": 13,
+      "rise_pct": 5.006949665446148,
+      "sample": "c76e2d9b98c8",
+      "since_2017": {
+        "highest_pct": 5.006949665446148,
+        "lowest_pct": -1.0737519917394134,
+        "n": 5,
+        "rise_pct": 2.9920727872831288,
+        "sample": "1c7c80e43b69"
+      },
+      "since_2017_with_pooled_starts": {
+        "highest_pct": 7.108341395902684,
+        "lowest_pct": -1.0737519917394134,
+        "n": 6,
+        "rise_pct": 3.1334524548261355,
+        "sample": "17dd553d9bd1"
+      },
+      "with_pooled_starts": {
+        "highest_pct": 17.002772560636757,
+        "lowest_pct": -3.019924367319471,
+        "n": 15,
+        "rise_pct": 5.2294923994470555,
+        "sample": "5180cd5b71e1"
+      }
+    },
+    "median": {
+      "by_segment": {
+        "2004_2007": {
+          "highest_pct": 7.14285714285714,
+          "lowest_pct": 0.0,
+          "n": 3,
+          "rise_pct": 6.666666666666665,
+          "sample": "ea1bc56dc79a"
+        },
+        "2008_2012": {
+          "highest_pct": 14.143950954646002,
+          "lowest_pct": -7.140759757070992,
+          "n": 4,
+          "rise_pct": 8.278170248590166,
+          "sample": "e107f6e5561f"
+        },
+        "2013_2015": {
+          "highest_pct": 9.166410726260121,
+          "lowest_pct": 4.149399254131603,
+          "n": 2,
+          "rise_pct": 6.657904990195862,
+          "sample": "10c4c7793258"
+        },
+        "2017_2020": {
+          "highest_pct": 5.125985801388966,
+          "lowest_pct": 0.0,
+          "n": 3,
+          "rise_pct": 2.7845889678496327,
+          "sample": "aa0e32fc15b4"
+        },
+        "2021_2024": {
+          "highest_pct": 6.88297094500494,
+          "lowest_pct": 2.511930951644148,
+          "n": 3,
+          "rise_pct": 5.073716100000003,
+          "sample": "507446fa3fde"
+        }
+      },
+      "highest_pct": 14.143950954646002,
+      "lowest_pct": -7.140759757070992,
+      "n": 13,
+      "rise_pct": 5.125985801388966,
+      "sample": "84f6b96da8bb",
+      "since_2017": {
+        "highest_pct": 6.88297094500494,
+        "lowest_pct": 0.0,
+        "n": 5,
+        "rise_pct": 2.7845889678496327,
+        "sample": "42bb93a61ebd"
+      },
+      "since_2017_with_pooled_starts": {
+        "highest_pct": 6.88297094500494,
+        "lowest_pct": 0.0,
+        "n": 6,
+        "rise_pct": 3.929152533924818,
+        "sample": "ddd9c12bffef"
+      },
+      "with_pooled_starts": {
+        "highest_pct": 14.143950954646002,
+        "lowest_pct": -7.140759757070992,
+        "n": 15,
+        "rise_pct": 5.125985801388966,
+        "sample": "b994ed27d3bb"
+      }
+    }
+  },
+  "real_pay": {
+    "coverage": {
+      "employees_share_pct": 46.96556321124667,
+      "year": 2024
+    },
+    "dropped": {
+      "reason": "before 2004: outside the post's window, 2004 to 2024",
+      "years": [
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003
+      ]
+    },
+    "flagged_breaks": [
+      2008,
+      2013,
+      2021
+    ],
+    "mean": {
+      "series": [
+        {
+          "index": 100.0,
+          "nominal": 840021.08,
+          "real": 2382009.7970240903,
+          "year": 2004
+        },
+        {
+          "index": 91.69227836771483,
+          "nominal": 850790.049,
+          "real": 2184119.053833568,
+          "year": 2005
+        },
+        {
+          "index": 94.85327890349912,
+          "nominal": 995447.946,
+          "real": 2259414.3962799334,
+          "year": 2006
+        },
+        {
+          "index": 96.2971630691605,
+          "nominal": 1075350.928,
+          "real": 2293807.858563667,
+          "year": 2007
+        },
+        {
+          "index": 91.7960704908031,
+          "nominal": 1139076.349,
+          "real": 2186591.39237407,
+          "year": 2008
+        },
+        {
+          "index": 100.2019520886967,
+          "nominal": 1305004.134,
+          "real": 2386820.31556214,
+          "year": 2009
+        },
+        {
+          "index": 100.29415252936299,
+          "nominal": 1373249.226,
+          "real": 2389016.539091711,
+          "year": 2010
+        },
+        {
+          "index": 92.31933687095851,
+          "nominal": 1331778.138,
+          "real": 2199055.6488139047,
+          "year": 2011
+        },
+        {
+          "index": 94.18597461142775,
+          "nominal": 1416851.816,
+          "real": 2243519.1426668316,
+          "year": 2012
+        },
+        {
+          "index": 97.88328943797515,
+          "nominal": 1575305.674,
+          "real": 2331589.5440620147,
+          "year": 2013
+        },
+        {
+          "index": 99.4321128225977,
+          "nominal": 1703837.072,
+          "real": 2368482.668822324,
+          "year": 2014
+        },
+        {
+          "index": 99.74918769151407,
+          "nominal": 1818033.31,
+          "real": 2376035.4232638134,
+          "year": 2015
+        },
+        {
+          "index": 112.65206600974423,
+          "nominal": 2125593.661,
+          "real": 2683383.2489021528,
+          "year": 2016
+        },
+        {
+          "index": 124.24872143124453,
+          "nominal": 2433700.752,
+          "real": 2959616.717169415,
+          "year": 2017
+        },
+        {
+          "index": 121.9883836694635,
+          "nominal": 2465848.915,
+          "real": 2905775.250237956,
+          "year": 2018
+        },
+        {
+          "index": 124.32840072338288,
+          "nominal": 2589312.729,
+          "real": 2961514.6857143505,
+          "year": 2019
+        },
+        {
+          "index": 120.55711235716244,
+          "nominal": 2561509.932,
+          "real": 2871682.2273569494,
+          "year": 2020
+        },
+        {
+          "index": 116.38807606857112,
+          "nominal": 2511508.115,
+          "real": 2772375.374521215,
+          "year": 2021
+        },
+        {
+          "index": 119.62574474091507,
+          "nominal": 2690034.686,
+          "real": 2849496.9594916273,
+          "year": 2022
+        },
+        {
+          "index": 119.17044537250112,
+          "nominal": 2778128.806,
+          "real": 2838651.683930218,
+          "year": 2023
+        },
+        {
+          "index": 120.11925583071239,
+          "nominal": 2861252.442,
+          "real": 2861252.442,
+          "year": 2024
+        }
+      ],
+      "windows": {
+        "2004_2007": {
+          "crosses": [],
+          "fall_pct": 3.702836930839505,
+          "from": 2004,
+          "high_pct": -3.702836930839497,
+          "low_pct": -3.702837756693638,
+          "n": 4,
+          "sample": "30ab18640130",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2007,
+          "whole_pct_stable": true
+        },
+        "2004_2015": {
+          "crosses": [
+            2008,
+            2013
+          ],
+          "fall_pct": 0.25081230848592173,
+          "from": 2004,
+          "high_pct": 1.5290250563200027,
+          "low_pct": -0.25081230848592173,
+          "n": 12,
+          "sample": "cc88c5c07166",
+          "sign_stable": false,
+          "starts_on_pooled_year": false,
+          "to": 2015,
+          "whole_pct_stable": false
+        },
+        "2004_2024": {
+          "crosses": [
+            2008,
+            2013,
+            2016,
+            2021
+          ],
+          "from": 2004,
+          "high_pct": 22.070801026823258,
+          "low_pct": 20.119255830712383,
+          "n": 21,
+          "rise_pct": 20.119255830712383,
+          "sample": "0fdb01bcf7aa",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2024,
+          "whole_pct_stable": false
+        },
+        "2008_2012": {
+          "crosses": [],
+          "from": 2008,
+          "high_pct": 3.257986513558096,
+          "low_pct": 2.6034928378160758,
+          "n": 5,
+          "rise_pct": 2.6034928378160758,
+          "sample": "57d4df2c6859",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2012,
+          "whole_pct_stable": true
+        },
+        "2013_2015": {
+          "crosses": [],
+          "from": 2013,
+          "high_pct": 2.0986330099002246,
+          "low_pct": 1.906248006429409,
+          "n": 3,
+          "rise_pct": 1.906248006429409,
+          "sample": "4c4dec7a5ce9",
+          "sign_stable": true,
+          "starts_on_pooled_year": true,
+          "to": 2015,
+          "whole_pct_stable": true
+        },
+        "2015_2017": {
+          "crosses": [
+            2016
+          ],
+          "from": 2015,
+          "high_pct": 24.56113609215355,
+          "low_pct": 24.56113552733539,
+          "n": 3,
+          "rise_pct": 24.56113609215355,
+          "sample": "6dbaecd33c06",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2017,
+          "whole_pct_stable": true
+        },
+        "2017_2020": {
+          "crosses": [],
+          "fall_pct": 2.971144516867259,
+          "from": 2017,
+          "high_pct": -2.871874276096905,
+          "low_pct": -2.9866935016249423,
+          "n": 4,
+          "sample": "38d448412a2e",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2020,
+          "whole_pct_stable": true
+        },
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "fall_pct": 3.3235477620727605,
+          "from": 2017,
+          "high_pct": -3.3235477620727605,
+          "low_pct": -3.4942789169393067,
+          "n": 8,
+          "sample": "cacc7f4f91a6",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2024,
+          "whole_pct_stable": true
+        },
+        "2019_2024": {
+          "crosses": [
+            2021
+          ],
+          "fall_pct": 3.385505538702617,
+          "from": 2019,
+          "high_pct": -3.385505538702617,
+          "low_pct": -3.55612718727582,
+          "n": 6,
+          "sample": "b086250bd1a0",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2024,
+          "whole_pct_stable": false
+        },
+        "2021_2024": {
+          "crosses": [],
+          "from": 2021,
+          "high_pct": 3.2058092960854467,
+          "low_pct": 2.9386237052576254,
+          "n": 4,
+          "rise_pct": 3.2058092960854467,
+          "sample": "2b4eb70accd0",
+          "sign_stable": true,
+          "starts_on_pooled_year": true,
+          "to": 2024,
+          "whole_pct_stable": true
+        }
+      },
+      "within_segments": {
+        "high_pct": 1.5033645742068114,
+        "low_pct": 0.8280812346802113,
+        "n": 20,
+        "rise_pct": 0.8280812346802113,
+        "sample": "f089475b56c8",
+        "segments": [
+          [
+            2004,
+            2007
+          ],
+          [
+            2008,
+            2012
+          ],
+          [
+            2013,
+            2015
+          ],
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ],
+        "sign_stable": true,
+        "whole_pct_stable": false
+      },
+      "within_segments_range": {
+        "high_pct": 1.5033645742068114,
+        "low_pct": -3.428889566738169,
+        "sign_stable": false
+      },
+      "within_segments_without_pooled_starts": {
+        "fall_pct": 3.428889566738169,
+        "high_pct": -2.965304931937518,
+        "low_pct": -3.428889566738169,
+        "n": 18,
+        "sample": "dfeeb626aeb8",
+        "segments": [
+          [
+            2004,
+            2007
+          ],
+          [
+            2008,
+            2012
+          ],
+          [
+            2014,
+            2015
+          ],
+          [
+            2017,
+            2020
+          ],
+          [
+            2022,
+            2024
+          ]
+        ],
+        "sign_stable": true,
+        "whole_pct_stable": true
+      }
+    },
+    "median": {
+      "flat_runs": [
+        [
+          2004,
+          2005
+        ],
+        [
+          2019,
+          2020,
+          2021
+        ]
+      ],
+      "heaped_years": [
+        2004,
+        2005,
+        2006,
+        2007,
+        2019,
+        2020,
+        2021
+      ],
+      "jump_2016_pct": 31.660596000795604,
+      "series": [
+        {
+          "index": 100.0,
+          "nominal": 700000.0,
+          "real": 1984958.3511843095,
+          "year": 2004
+        },
+        {
+          "index": 90.53167322847763,
+          "nominal": 700000.0,
+          "real": 1797016.0082155564,
+          "year": 2005
+        },
+        {
+          "index": 85.7604796767601,
+          "nominal": 750000.0,
+          "real": 1702309.803359572,
+          "year": 2006
+        },
+        {
+          "index": 85.96969982121018,
+          "nominal": 800000.0,
+          "real": 1706462.7360891937,
+          "year": 2007
+        },
+        {
+          "index": 77.94456501017156,
+          "nominal": 805976.607,
+          "real": 1547167.1524636834,
+          "year": 2008
+        },
+        {
+          "index": 84.76796892953625,
+          "nominal": 919973.543,
+          "real": 1682608.8783961504,
+          "year": 2009
+        },
+        {
+          "index": 85.72730203202279,
+          "nominal": 978139.419,
+          "real": 1701651.2409296324,
+          "year": 2010
+        },
+        {
+          "index": 75.55771696081487,
+          "nominal": 908292.833,
+          "real": 1499789.2127778982,
+          "year": 2011
+        },
+        {
+          "index": 79.87199648773228,
+          "nominal": 1001245.531,
+          "real": 1585425.86454088,
+          "year": 2012
+        },
+        {
+          "index": 81.93490405264087,
+          "nominal": 1098836.524,
+          "real": 1626373.7205277462,
+          "year": 2013
+        },
+        {
+          "index": 84.00649535655444,
+          "nominal": 1199560.393,
+          "real": 1667493.9451171865,
+          "year": 2014
+        },
+        {
+          "index": 82.25807903889441,
+          "nominal": 1249334.943,
+          "real": 1632788.6094063246,
+          "year": 2015
+        },
+        {
+          "index": 104.61302566765615,
+          "nominal": 1644881.832,
+          "real": 2076524.989416726,
+          "year": 2016
+        },
+        {
+          "index": 113.39889104891977,
+          "nominal": 1850938.167,
+          "real": 2250920.7580259293,
+          "year": 2017
+        },
+        {
+          "index": 112.94423613078884,
+          "nominal": 1902479.187,
+          "real": 2241896.047259419,
+          "year": 2018
+        },
+        {
+          "index": 115.2412555332101,
+          "nominal": 2000000.0,
+          "real": 2287490.925716104,
+          "year": 2019
+        },
+        {
+          "index": 112.95850428888468,
+          "nominal": 2000000.0,
+          "real": 2242179.2642551027,
+          "year": 2020
+        },
+        {
+          "index": 111.22336845490291,
+          "nominal": 2000000.0,
+          "real": 2207737.5406140904,
+          "year": 2021
+        },
+        {
+          "index": 112.14579834270997,
+          "nominal": 2101474.322,
+          "real": 2226047.3897059364,
+          "year": 2022
+        },
+        {
+          "index": 115.62212160763134,
+          "nominal": 2246118.189,
+          "real": 2295050.9586671563,
+          "year": 2023
+        },
+        {
+          "index": 115.99936722230008,
+          "nominal": 2302539.127,
+          "real": 2302539.127,
+          "year": 2024
+        }
+      ],
+      "windows": {
+        "2004_2007": {
+          "crosses": [],
+          "fall_pct": 14.030300178789826,
+          "from": 2004,
+          "heaped_ends": [
+            2004,
+            2007
+          ],
+          "high_pct": -14.030300178789826,
+          "low_pct": -14.030300916074633,
+          "n": 4,
+          "sample": "ac2419dbd5dc",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2007,
+          "whole_pct_stable": true
+        },
+        "2004_2015": {
+          "crosses": [
+            2008,
+            2013
+          ],
+          "fall_pct": 17.74192096110559,
+          "from": 2004,
+          "heaped_ends": [
+            2004
+          ],
+          "high_pct": -16.274179658957276,
+          "low_pct": -17.74192096110559,
+          "n": 12,
+          "sample": "fc9825975626",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2015,
+          "whole_pct_stable": false
+        },
+        "2004_2024": {
+          "crosses": [
+            2008,
+            2013,
+            2016,
+            2021
+          ],
+          "from": 2004,
+          "heaped_ends": [
+            2004
+          ],
+          "high_pct": 17.883977697856285,
+          "low_pct": 15.999367222300073,
+          "n": 21,
+          "rise_pct": 15.999367222300073,
+          "sample": "8fc8b8be96c1",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2024,
+          "whole_pct_stable": false
+        },
+        "2008_2012": {
+          "crosses": [],
+          "from": 2008,
+          "heaped_ends": [],
+          "high_pct": 3.12648359837399,
+          "low_pct": 2.472823444853657,
+          "n": 5,
+          "rise_pct": 2.472823444853657,
+          "sample": "a534a4a20267",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2012,
+          "whole_pct_stable": false
+        },
+        "2013_2015": {
+          "crosses": [],
+          "from": 2013,
+          "heaped_ends": [],
+          "high_pct": 0.5839598522015342,
+          "low_pct": 0.3944289555107135,
+          "n": 3,
+          "rise_pct": 0.3944289555107135,
+          "sample": "801126953bf1",
+          "sign_stable": true,
+          "starts_on_pooled_year": true,
+          "to": 2015,
+          "whole_pct_stable": false
+        },
+        "2015_2017": {
+          "crosses": [
+            2016
+          ],
+          "from": 2015,
+          "heaped_ends": [],
+          "high_pct": 37.857451053897016,
+          "low_pct": 37.85745042878717,
+          "n": 3,
+          "rise_pct": 37.857451053897,
+          "sample": "ecb06bbf52b8",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2017,
+          "whole_pct_stable": true
+        },
+        "2017_2020": {
+          "crosses": [],
+          "fall_pct": 0.388351910641801,
+          "from": 2017,
+          "heaped_ends": [
+            2020
+          ],
+          "high_pct": -0.2864392142575704,
+          "low_pct": -0.4043147908604528,
+          "n": 4,
+          "sample": "e0e15f1630ef",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2020,
+          "whole_pct_stable": true
+        },
+        "2017_2024": {
+          "crosses": [
+            2021
+          ],
+          "from": 2017,
+          "heaped_ends": [],
+          "high_pct": 2.293211290980325,
+          "low_pct": 2.1125609082404155,
+          "n": 8,
+          "rise_pct": 2.293211290980325,
+          "sample": "9700f19e7515",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2024,
+          "whole_pct_stable": true
+        },
+        "2019_2024": {
+          "crosses": [
+            2021
+          ],
+          "from": 2019,
+          "heaped_ends": [
+            2019
+          ],
+          "high_pct": 0.6578474744849536,
+          "low_pct": 0.48008524560112176,
+          "n": 6,
+          "rise_pct": 0.6578474744849536,
+          "sample": "1c0a3dd2667d",
+          "sign_stable": true,
+          "starts_on_pooled_year": false,
+          "to": 2024,
+          "whole_pct_stable": false
+        },
+        "2021_2024": {
+          "crosses": [],
+          "from": 2021,
+          "heaped_ends": [
+            2021
+          ],
+          "high_pct": 4.294060532192611,
+          "low_pct": 4.024057609167394,
+          "n": 4,
+          "rise_pct": 4.294060532192611,
+          "sample": "91a603c2d140",
+          "sign_stable": true,
+          "starts_on_pooled_year": true,
+          "to": 2024,
+          "whole_pct_stable": true
+        }
+      },
+      "within_segments": {
+        "fall_pct": 8.117367683794118,
+        "high_pct": -7.5019953585926835,
+        "low_pct": -8.117367683794118,
+        "n": 20,
+        "sample": "92fe1d41d652",
+        "segments": [
+          [
+            2004,
+            2007
+          ],
+          [
+            2008,
+            2012
+          ],
+          [
+            2013,
+            2015
+          ],
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ],
+        "sign_stable": true,
+        "whole_pct_stable": true
+      },
+      "within_segments_range": {
+        "high_pct": -7.5019953585926835,
+        "low_pct": -11.120306537315795,
+        "sign_stable": true
+      },
+      "within_segments_without_pooled_starts": {
+        "fall_pct": 11.120306537315795,
+        "high_pct": -10.693644152983294,
+        "low_pct": -11.120306537315795,
+        "n": 18,
+        "sample": "cabc9a9ece40",
+        "segments": [
+          [
+            2004,
+            2007
+          ],
+          [
+            2008,
+            2012
+          ],
+          [
+            2014,
+            2015
+          ],
+          [
+            2017,
+            2020
+          ],
+          [
+            2022,
+            2024
+          ]
+        ],
+        "sign_stable": true,
+        "whole_pct_stable": true
+      }
+    },
+    "pooled_years": [
+      2013,
+      2021
+    ],
+    "rounds": {
+      "2015Q3_2016Q1": {
+        "crosses": [
+          2016
+        ],
+        "high_pct": 4.299145338956878,
+        "low_pct": 4.299145198805454,
+        "n": 2,
+        "rise_pct": 4.299145338956878,
+        "sample": "b19d25f8c1bb",
+        "sign_stable": true,
+        "whole_pct_stable": true
+      },
+      "2016Q1_2016Q3": {
+        "crosses": [
+          2016
+        ],
+        "high_pct": 14.574574890529735,
+        "low_pct": 14.574574876316904,
+        "n": 2,
+        "rise_pct": 14.574574890529735,
+        "sample": "2ab3f3718045",
+        "sign_stable": true,
+        "whole_pct_stable": true
+      },
+      "2017Q1_2020Q1": {
+        "crosses": [],
+        "high_pct": 0.4302763473717608,
+        "low_pct": 0.30488805299253574,
+        "n": 7,
+        "rise_pct": 0.3276311286018352,
+        "sample": "03078a43cc4a",
+        "sign_stable": true,
+        "whole_pct_stable": true
+      },
+      "2017Q1_2024Q1": {
+        "crosses": [
+          2021
+        ],
+        "fall_pct": 6.925396326654953,
+        "high_pct": -6.925396326654953,
+        "low_pct": -7.089766703876643,
+        "n": 15,
+        "sample": "3af507971444",
+        "sign_stable": true,
+        "whole_pct_stable": true
+      },
+      "2017Q3_2020Q3": {
+        "crosses": [],
+        "fall_pct": 6.765019741179512,
+        "high_pct": -6.669631014883281,
+        "low_pct": -6.765019741179512,
+        "n": 7,
+        "sample": "78abcc505828",
+        "sign_stable": true,
+        "whole_pct_stable": true
+      },
+      "2017Q3_2024Q3": {
+        "crosses": [
+          2021
+        ],
+        "high_pct": 0.11311475611652799,
+        "low_pct": -0.06368583213912649,
+        "n": 15,
+        "rise_pct": 0.11311475611652799,
+        "sample": "001fdd2d00dc",
+        "sign_stable": false,
+        "whole_pct_stable": true
+      },
+      "2021Q3_2024Q3": {
+        "crosses": [],
+        "high_pct": 9.647533182513612,
+        "low_pct": 9.363670857941031,
+        "n": 7,
+        "rise_pct": 9.647533182513612,
+        "sample": "f4cb3da3539c",
+        "sign_stable": true,
+        "whole_pct_stable": false
+      },
+      "2022Q1_2024Q1": {
+        "crosses": [],
+        "fall_pct": 2.2270957077568876,
+        "high_pct": -2.2270957077568876,
+        "low_pct": -2.4802162576411657,
+        "n": 5,
+        "sample": "8e9b29917243",
+        "sign_stable": true,
+        "whole_pct_stable": true
+      },
+      "2022Q3_2024Q3": {
+        "crosses": [],
+        "high_pct": 1.4201103857702346,
+        "low_pct": 1.1575477228729758,
+        "n": 5,
+        "rise_pct": 1.4201103857702346,
+        "sample": "c69575b67d59",
+        "sign_stable": true,
+        "whole_pct_stable": true
+      }
+    },
+    "segments": [
+      [
+        2004,
+        2007
+      ],
+      [
+        2008,
+        2012
+      ],
+      [
+        2013,
+        2015
+      ],
+      [
+        2017,
+        2020
+      ],
+      [
+        2021,
+        2024
+      ]
+    ],
+    "step_year": 2016
+  },
+  "rice": {
+    "against_cpi": {
+      "cpi_high_pct": 26.562926734990654,
+      "cpi_low_pct": 26.339416000401904,
+      "cpi_rise_pct": 26.339416000401904,
+      "from": "2018-01",
+      "n": 107,
+      "rice_rise_pct": 38.003854401346345,
+      "sample": "ed9e79a3d0f2",
+      "to": "2026-11"
+    },
+    "against_cpi_since_2022": {
+      "cpi_high_pct": 10.08434892065113,
+      "cpi_low_pct": 9.799355740442795,
+      "cpi_rise_pct": 9.799355740442795,
+      "from": "2022-12",
+      "n": 48,
+      "rice_rise_pct": 31.93719994809914,
+      "sample": "b0bb032ed92d",
+      "to": "2026-11"
+    },
+    "against_cpi_to_2022": {
+      "cpi_high_pct": 15.063895546945227,
+      "cpi_low_pct": 14.946293971399637,
+      "cpi_rise_pct": 15.063895546945227,
+      "from": "2018-01",
+      "n": 60,
+      "rice_rise_pct": 4.598137944138325,
+      "sample": "b80c30c72b52",
+      "to": "2022-12"
+    },
+    "dropped": {
+      "fao": {
+        "from": "2023-01",
+        "months": 46,
+        "reason": "from January 2023 the FAO series changes its basis"
+      },
+      "pihps": {
+        "by_year": {
+          "2018": 12,
+          "2019": 12,
+          "2020": 18,
+          "2021": 9,
+          "2022": 8,
+          "2023": 12,
+          "2024": 3,
+          "2025": 2,
+          "2026": 2
+        },
+        "days": [
+          {
+            "date": "01/01/2018",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "16/02/2018",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "30/03/2018",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/05/2018",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "10/05/2018",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "29/05/2018",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "17/08/2018",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "22/08/2018",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "11/09/2018",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "20/11/2018",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "24/12/2018",
+            "provinces": 11,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "25/12/2018",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/01/2019",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "05/02/2019",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "07/03/2019",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "03/04/2019",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "17/04/2019",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "19/04/2019",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/05/2019",
+            "provinces": 4,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "30/05/2019",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "06/06/2019",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "07/06/2019",
+            "provinces": 5,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "24/12/2019",
+            "provinces": 17,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "25/12/2019",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "25/03/2020",
+            "provinces": 10,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "10/04/2020",
+            "provinces": 6,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/05/2020",
+            "provinces": 4,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "07/05/2020",
+            "provinces": 4,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "21/05/2020",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "22/05/2020",
+            "provinces": 8,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "25/05/2020",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/06/2020",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "31/07/2020",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "17/08/2020",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "20/08/2020",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "21/08/2020",
+            "provinces": 9,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "28/10/2020",
+            "provinces": 10,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "29/10/2020",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "30/10/2020",
+            "provinces": 5,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "09/12/2020",
+            "provinces": 6,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "24/12/2020",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "31/12/2020",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "12/02/2021",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "11/03/2021",
+            "provinces": 4,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "02/04/2021",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "26/05/2021",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/06/2021",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "20/07/2021",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "11/08/2021",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "17/08/2021",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "20/10/2021",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/02/2022",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "15/04/2022",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "29/04/2022",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "04/05/2022",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "05/05/2022",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "06/05/2022",
+            "provinces": 2,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "16/05/2022",
+            "provinces": 1,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "17/08/2022",
+            "provinces": 3,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "22/03/2023",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "07/04/2023",
+            "provinces": 25,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "19/04/2023",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "20/04/2023",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "21/04/2023",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "24/04/2023",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "25/04/2023",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/05/2023",
+            "provinces": 17,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "19/07/2023",
+            "provinces": 28,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "28/09/2023",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "25/12/2023",
+            "provinces": 5,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "26/12/2023",
+            "provinces": 6,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/01/2024",
+            "provinces": 23,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "16/09/2024",
+            "provinces": 27,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "27/11/2024",
+            "provinces": 25,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "01/01/2025",
+            "provinces": 29,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "11/02/2025",
+            "provinces": 26,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "24/12/2026",
+            "provinces": 8,
+            "reason": "fewer than 30 provinces hold a price"
+          },
+          {
+            "date": "25/12/2026",
+            "provinces": 8,
+            "reason": "fewer than 30 provinces hold a price"
+          }
+        ],
+        "incomplete_month": {
+          "month": "2026-12",
+          "reason": "the last price is well before the end of its month: left out of the annual prices"
+        },
+        "partial_years": {
+          "reason": "fewer than 12 full months: no annual price",
+          "years": [
+            2026
+          ]
+        },
+        "unpriced": {
+          "days": [
+            "01/06/2018",
+            "14/06/2018",
+            "15/06/2018",
+            "27/06/2018",
+            "05/06/2019",
+            "01/01/2020",
+            "25/12/2020",
+            "01/01/2021",
+            "12/05/2021",
+            "13/05/2021",
+            "14/05/2021",
+            "28/02/2022",
+            "03/03/2022",
+            "02/05/2022",
+            "03/05/2022",
+            "26/05/2022",
+            "01/06/2022",
+            "28/12/2026",
+            "29/12/2026",
+            "30/12/2026",
+            "31/12/2026"
+          ],
+          "reason": "no price in any row: a holiday, or a day not yet published"
+        }
+      }
+    },
+    "fao": {
+      "peak_year": 2009,
+      "series": [
+        {
+          "kg_mean": 178.56914603522972,
+          "kg_median": 126.35022627123475,
+          "months": 11,
+          "price": 6378.909090909091,
+          "year": 2008
+        },
+        {
+          "kg_mean": 195.03387062545147,
+          "kg_median": 137.4907529329713,
+          "months": 12,
+          "price": 6691.166666666667,
+          "year": 2009
+        },
+        {
+          "kg_mean": 171.30284114014844,
+          "kg_median": 122.01576984968503,
+          "months": 12,
+          "price": 8016.5,
+          "year": 2010
+        },
+        {
+          "kg_mean": 143.1211561215443,
+          "kg_median": 97.61079315440209,
+          "months": 12,
+          "price": 9305.25,
+          "year": 2011
+        },
+        {
+          "kg_mean": 135.89818393413796,
+          "kg_median": 96.03506012309167,
+          "months": 12,
+          "price": 10425.833333333334,
+          "year": 2012
+        },
+        {
+          "kg_mean": 145.13372812284072,
+          "kg_median": 101.23637841074856,
+          "months": 12,
+          "price": 10854.166666666666,
+          "year": 2013
+        },
+        {
+          "kg_mean": 148.66066720471153,
+          "kg_median": 104.66226572145271,
+          "months": 12,
+          "price": 11461.25,
+          "year": 2014
+        },
+        {
+          "kg_mean": 142.42794006854905,
+          "kg_median": 97.8751057026277,
+          "months": 12,
+          "price": 12764.583333333334,
+          "year": 2015
+        },
+        {
+          "kg_mean": 161.1600531490093,
+          "kg_median": 124.71303821269711,
+          "months": 12,
+          "price": 13189.333333333334,
+          "year": 2016
+        },
+        {
+          "kg_mean": 184.02853917262672,
+          "kg_median": 139.9619269920287,
+          "months": 12,
+          "price": 13224.583333333334,
+          "year": 2017
+        },
+        {
+          "kg_mean": 175.13753435846445,
+          "kg_median": 135.12405887993182,
+          "months": 12,
+          "price": 14079.5,
+          "year": 2018
+        },
+        {
+          "kg_mean": 184.3123984055237,
+          "kg_median": 142.3639534469872,
+          "months": 12,
+          "price": 14048.5,
+          "year": 2019
+        },
+        {
+          "kg_mean": 180.84225157084697,
+          "kg_median": 141.1997270138611,
+          "months": 12,
+          "price": 14164.333333333334,
+          "year": 2020
+        },
+        {
+          "kg_mean": 178.90570575455013,
+          "kg_median": 142.46874591886404,
+          "months": 12,
+          "price": 14038.166666666666,
+          "year": 2021
+        },
+        {
+          "kg_mean": 188.46686536002665,
+          "kg_median": 147.2316621652392,
+          "months": 12,
+          "price": 14273.25,
+          "year": 2022
+        }
+      ],
+      "windows": {
+        "2008_2012": {
+          "crosses": [],
+          "fall_pct": 23.89604422069267,
+          "from": 2008,
+          "n": 5,
+          "sample": "f3c5362c085c",
+          "starts_on_pooled_year": false,
+          "to": 2012
+        },
+        "2008_2015": {
+          "crosses": [
+            2013
+          ],
+          "fall_pct": 20.239334044611724,
+          "from": 2008,
+          "n": 8,
+          "sample": "89b6ef93c593",
+          "starts_on_pooled_year": false,
+          "to": 2015
+        },
+        "2008_2022": {
+          "crosses": [
+            2013,
+            2016,
+            2021
+          ],
+          "from": 2008,
+          "n": 15,
+          "rise_pct": 5.54279367099858,
+          "sample": "3502207123c5",
+          "starts_on_pooled_year": false,
+          "to": 2022
+        },
+        "2013_2015": {
+          "crosses": [],
+          "fall_pct": 1.8643413142405487,
+          "from": 2013,
+          "n": 3,
+          "sample": "9d5b5c9cfb05",
+          "starts_on_pooled_year": true,
+          "to": 2015
+        },
+        "2015_2017": {
+          "crosses": [
+            2016
+          ],
+          "from": 2015,
+          "n": 3,
+          "rise_pct": 29.208172977897277,
+          "sample": "0bc762331ad0",
+          "starts_on_pooled_year": false,
+          "to": 2017
+        },
+        "2017_2020": {
+          "crosses": [],
+          "fall_pct": 1.731409495562467,
+          "from": 2017,
+          "n": 4,
+          "sample": "2440be605375",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2017_2022": {
+          "crosses": [
+            2021
+          ],
+          "from": 2017,
+          "n": 6,
+          "rise_pct": 2.411759723439733,
+          "sample": "c5e27c267213",
+          "starts_on_pooled_year": false,
+          "to": 2022
+        },
+        "2018_2022": {
+          "crosses": [
+            2021
+          ],
+          "from": 2018,
+          "n": 5,
+          "rise_pct": 7.610779180138655,
+          "sample": "e74ef3b218ea",
+          "starts_on_pooled_year": false,
+          "to": 2022
+        }
+      },
+      "windows_median": {
+        "2008_2012": {
+          "crosses": [],
+          "fall_pct": 23.992965460200935,
+          "from": 2008,
+          "heaped_ends": [],
+          "n": 5,
+          "sample": "51fd5af7b007",
+          "starts_on_pooled_year": false,
+          "to": 2012
+        },
+        "2008_2015": {
+          "crosses": [
+            2013
+          ],
+          "fall_pct": 22.536659734569678,
+          "from": 2008,
+          "heaped_ends": [],
+          "n": 8,
+          "sample": "17740db43cf4",
+          "starts_on_pooled_year": false,
+          "to": 2015
+        },
+        "2008_2022": {
+          "crosses": [
+            2013,
+            2016,
+            2021
+          ],
+          "from": 2008,
+          "heaped_ends": [],
+          "n": 15,
+          "rise_pct": 16.52663118242343,
+          "sample": "91852acac0c0",
+          "starts_on_pooled_year": false,
+          "to": 2022
+        },
+        "2013_2015": {
+          "crosses": [],
+          "fall_pct": 3.3202221976798554,
+          "from": 2013,
+          "heaped_ends": [],
+          "n": 3,
+          "sample": "afede3bdea9b",
+          "starts_on_pooled_year": true,
+          "to": 2015
+        },
+        "2015_2017": {
+          "crosses": [
+            2016
+          ],
+          "from": 2015,
+          "heaped_ends": [],
+          "n": 3,
+          "rise_pct": 43.0005372533366,
+          "sample": "dd1906f558d3",
+          "starts_on_pooled_year": false,
+          "to": 2017
+        },
+        "2017_2020": {
+          "crosses": [],
+          "from": 2017,
+          "heaped_ends": [
+            2020
+          ],
+          "n": 4,
+          "rise_pct": 0.8843833808481942,
+          "sample": "6fa81f32cace",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2017_2022": {
+          "crosses": [
+            2021
+          ],
+          "from": 2017,
+          "heaped_ends": [],
+          "n": 6,
+          "rise_pct": 5.19408051135543,
+          "sample": "c85c3ca3c706",
+          "starts_on_pooled_year": false,
+          "to": 2022
+        },
+        "2018_2022": {
+          "crosses": [
+            2021
+          ],
+          "from": 2018,
+          "heaped_ends": [],
+          "n": 5,
+          "rise_pct": 8.960360860730143,
+          "sample": "e69225e187b9",
+          "starts_on_pooled_year": false,
+          "to": 2022
+        }
+      },
+      "within_segments": {
+        "fall_pct": 22.685737799354342,
+        "n": 14,
+        "sample": "9a3db157e974",
+        "segments": [
+          [
+            2008,
+            2012
+          ],
+          [
+            2013,
+            2015
+          ],
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2022
+          ]
+        ]
+      },
+      "within_segments_median": {
+        "fall_pct": 23.388319344942698,
+        "n": 14,
+        "sample": "b5ca17281465",
+        "segments": [
+          [
+            2008,
+            2012
+          ],
+          [
+            2013,
+            2015
+          ],
+          [
+            2017,
+            2020
+          ],
+          [
+            2021,
+            2022
+          ]
+        ]
+      },
+      "within_segments_without_pooled_starts": {
+        "fall_pct": 28.34919504844865,
+        "n": 11,
+        "sample": "e7c2db47031f",
+        "segments": [
+          [
+            2008,
+            2012
+          ],
+          [
+            2014,
+            2015
+          ],
+          [
+            2017,
+            2020
+          ]
+        ]
+      }
+    },
+    "fao_over_pihps_pct": 19.53742490554886,
+    "monthly_report_check": {
+      "largest_gap_pct": 0.2512706738117432,
+      "n": 8,
+      "sample": "0d5c0d3c24d7",
+      "year": 2018
+    },
+    "pihps": {
+      "peak_year": 2022,
+      "series": [
+        {
+          "kg_mean": 209.0356623073173,
+          "kg_median": 161.27751966524337,
+          "months": 12,
+          "price": 11796.307327573564,
+          "year": 2018
+        },
+        {
+          "kg_mean": 220.1160614237184,
+          "kg_median": 170.0189080742888,
+          "months": 12,
+          "price": 11763.397510623416,
+          "year": 2019
+        },
+        {
+          "kg_mean": 216.2511700793037,
+          "kg_median": 168.8466379753266,
+          "months": 12,
+          "price": 11845.068542568542,
+          "year": 2020
+        },
+        {
+          "kg_mean": 214.2100045765926,
+          "kg_median": 170.58276921123354,
+          "months": 12,
+          "price": 11724.51361440492,
+          "year": 2021
+        },
+        {
+          "kg_mean": 225.39322954024578,
+          "kg_median": 176.07880177031979,
+          "months": 12,
+          "price": 11934.851332877648,
+          "year": 2022
+        },
+        {
+          "kg_mean": 202.32261674024974,
+          "kg_median": 163.5779120553674,
+          "months": 12,
+          "price": 13731.18265649301,
+          "year": 2023
+        },
+        {
+          "kg_mean": 186.2864162132384,
+          "kg_median": 149.91049229468462,
+          "months": 12,
+          "price": 15359.42609323044,
+          "year": 2024
+        },
+        {
+          "months": 12,
+          "price": 15572.744994485554,
+          "year": 2025
+        }
+      ],
+      "windows": {
+        "2018_2020": {
+          "crosses": [],
+          "from": 2018,
+          "n": 3,
+          "rise_pct": 3.451807070785084,
+          "sample": "ebfc3427e6e4",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2018_2024": {
+          "crosses": [
+            2021
+          ],
+          "fall_pct": 10.882949752676035,
+          "from": 2018,
+          "n": 7,
+          "sample": "c02d6f6ad9c6",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2021_2024": {
+          "crosses": [],
+          "fall_pct": 13.035613541275984,
+          "from": 2021,
+          "n": 4,
+          "sample": "4874088e532c",
+          "starts_on_pooled_year": true,
+          "to": 2024
+        },
+        "2022_2024": {
+          "crosses": [],
+          "fall_pct": 17.35048271271367,
+          "from": 2022,
+          "n": 3,
+          "sample": "44b31568a897",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        }
+      },
+      "windows_median": {
+        "2018_2020": {
+          "crosses": [],
+          "from": 2018,
+          "heaped_ends": [
+            2020
+          ],
+          "n": 3,
+          "rise_pct": 4.693225891490703,
+          "sample": "c314518f75c6",
+          "starts_on_pooled_year": false,
+          "to": 2020
+        },
+        "2018_2024": {
+          "crosses": [
+            2021
+          ],
+          "fall_pct": 7.04811643566493,
+          "from": 2018,
+          "heaped_ends": [],
+          "n": 7,
+          "sample": "2ce571509c7a",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        },
+        "2021_2024": {
+          "crosses": [],
+          "fall_pct": 12.118619607441323,
+          "from": 2021,
+          "heaped_ends": [
+            2021
+          ],
+          "n": 4,
+          "sample": "11a9b2164888",
+          "starts_on_pooled_year": true,
+          "to": 2024
+        },
+        "2022_2024": {
+          "crosses": [],
+          "fall_pct": 14.86170351713863,
+          "from": 2022,
+          "heaped_ends": [],
+          "n": 3,
+          "sample": "c6a1366ab505",
+          "starts_on_pooled_year": false,
+          "to": 2024
+        }
+      },
+      "within_segments": {
+        "fall_pct": 10.03377070042889,
+        "n": 7,
+        "sample": "c02d6f6ad9c6",
+        "segments": [
+          [
+            2018,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ]
+      },
+      "within_segments_median": {
+        "fall_pct": 7.994147909058313,
+        "n": 7,
+        "sample": "2ce571509c7a",
+        "segments": [
+          [
+            2018,
+            2020
+          ],
+          [
+            2021,
+            2024
+          ]
+        ]
+      },
+      "within_segments_without_pooled_starts": {
+        "fall_pct": 14.497580831021384,
+        "n": 6,
+        "sample": "c3c390e016a0",
+        "segments": [
+          [
+            2018,
+            2020
+          ],
+          [
+            2022,
+            2024
+          ]
+        ]
+      }
+    },
+    "since_last_pay_year": {
+      "cpi_high_pct": 6.043969025788565,
+      "cpi_low_pct": 6.043968990786741,
+      "cpi_rise_pct": 6.043968990786741,
+      "n": 13,
+      "rice_rise_pct": 7.4723935448230305,
+      "sample": "e786aa5cd5cc",
+      "to": "2026-11",
+      "year": 2024
+    },
+    "year_to_date": {
+      "against": 2025,
+      "cpi_rise_pct": 3.288116469211255,
+      "months": 11,
+      "n": 22,
+      "rice_rise_pct": 3.4890297853457763,
+      "sample": "eb8c9dda99a8",
+      "year": 2026
+    }
+  },
+  "scenario_litres": {
+    "litres_at_now": 286.1252442,
+    "litres_at_proposal_end": 238.4377035,
+    "median_litres_at_now": 230.25391269999997,
+    "median_litres_at_proposal_end": 191.87826058333332,
+    "pay_year": 2024,
+    "price_now": 10000,
+    "price_proposal_end": 12000
+  },
+  "scenario_year": 2027,
+  "scenarios": [
+    {
+      "flat_pay": {
+        "fall_pct": 16.666666666666664
+      },
+      "key": "pertalite_full",
+      "label": "Pertalite after both proposed steps",
+      "maker": "Andry Satrio Nugroho, Indef GTI",
+      "price_rise_pct": 20.0,
+      "price_to": 12000,
+      "with_raise_since_2017": {
+        "fall_pct": 14.173272677264059
+      },
+      "with_typical_median_raise": {
+        "fall_pct": 12.395011832175861
+      },
+      "with_typical_raise": {
+        "fall_pct": 12.49420861212821
+      },
+      "years_of_typical_raises": 3.731788386186631
+    },
+    {
+      "flat_pay": {
+        "fall_pct": 14.893617021276595
+      },
+      "key": "pertalite_2027_average",
+      "label": "Pertalite, 2027 average",
+      "maker": "our average of Andry Satrio Nugroho's two steps",
+      "price_rise_pct": 17.5,
+      "price_to": 11750.0,
+      "with_raise_since_2017": {
+        "fall_pct": 12.34717209592926
+      },
+      "with_typical_median_raise": {
+        "fall_pct": 10.531075913711518
+      },
+      "with_typical_raise": {
+        "fall_pct": 10.632383263450096
+      },
+      "years_of_typical_raises": 3.300863654543978
+    },
+    {
+      "flat_pay": {
+        "fall_pct": 13.043478260869556
+      },
+      "key": "rice_low",
+      "label": "Rice, low end of the what-if",
+      "maker": "World Bank",
+      "price_rise_pct": 15.0,
+      "price_to": null,
+      "with_raise_since_2017": {
+        "fall_pct": 10.441675837145104
+      },
+      "with_typical_median_raise": {
+        "fall_pct": 8.586099303140028
+      },
+      "with_typical_raise": {
+        "fall_pct": 8.689608986568565
+      },
+      "years_of_typical_raises": 2.86067101750305
+    },
+    {
+      "flat_pay": {
+        "fall_pct": 16.666666666666664
+      },
+      "key": "rice_high",
+      "label": "Rice, high end of the what-if",
+      "maker": "World Bank",
+      "price_rise_pct": 20.0,
+      "price_to": null,
+      "with_raise_since_2017": {
+        "fall_pct": 14.173272677264059
+      },
+      "with_typical_median_raise": {
+        "fall_pct": 12.395011832175861
+      },
+      "with_typical_raise": {
+        "fall_pct": 12.49420861212821
+      },
+      "years_of_typical_raises": 3.731788386186631
+    }
+  ],
+  "span": {
+    "first_pay_year": 2004,
+    "last_pay_year": 2024,
+    "last_price_month": "2026-11",
+    "years_between": 20
+  },
+  "world_bank": {
+    "benchmark_year": 2023,
+    "poverty_millions": 2.5
+  },
+  "years": {
+    "after_jump": 2017,
+    "before_jump": 2015,
+    "fao_first": 2008,
+    "fao_last": 2022,
+    "jump": 2016,
+    "last_break": 2021,
+    "latest_prices": 2026,
+    "pay_first": 2004,
+    "pay_last": 2024,
+    "rice_first": 2018,
+    "rice_peak": 2022
+  }
+}

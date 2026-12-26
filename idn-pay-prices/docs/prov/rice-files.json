@@ -1,0 +1,178 @@
+[
+ {
+  "key": "bi_pihps_rice_daily_2018",
+  "file": "data/bi_pihps_rice_daily_2018.json",
+  "sha256": "7fc8191d5f49ed81cba223152bb545c8550ba35726634366f9f5218b3cdbfc8b",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2018-01-01&end_date=2018-12-31",
+  "retrieved_utc": "2026-12-25T13:39:29Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2018",
+  "file": "data/bi_pihps_rice_monthly_t3_2018.json",
+  "sha256": "eaf7116282ece842a1f16334763710f0287ca877f6c9b0073ebe9ed6f70d0898",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2018-01-01&end_date=2018-12-31",
+  "retrieved_utc": "2026-12-25T13:38:50Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2019",
+  "file": "data/bi_pihps_rice_daily_2019.json",
+  "sha256": "514e8841966f9d3176cc9f93346c857bc8102c30389350e8946f24719b6bdd98",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2019-01-01&end_date=2019-12-31",
+  "retrieved_utc": "2026-12-25T13:42:21Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2019",
+  "file": "data/bi_pihps_rice_monthly_t3_2019.json",
+  "sha256": "bf0ccf01427a5ae09877bfe81e61223955ec30327d013575ef896a3044a4cede",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2019-01-01&end_date=2019-12-31",
+  "retrieved_utc": "2026-12-25T13:38:52Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2020",
+  "file": "data/bi_pihps_rice_daily_2020.json",
+  "sha256": "d8550ea322f54848efbaaae71effffdbc2d984db44a993d25443c12e51fa79cb",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2020-01-01&end_date=2020-12-31",
+  "retrieved_utc": "2026-12-25T13:42:38Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2020",
+  "file": "data/bi_pihps_rice_monthly_t3_2020.json",
+  "sha256": "a481e4d8f6d50b2c3c5ec610505a11945aa18e66d4022e85980fab58fbe4ed68",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2020-01-01&end_date=2020-12-31",
+  "retrieved_utc": "2026-12-25T13:38:57Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2021",
+  "file": "data/bi_pihps_rice_daily_2021.json",
+  "sha256": "6002b6bb789ff8a2fb16042e86a3ad8ccec42a88f554386a90a56357320b2e1e",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2021-01-01&end_date=2021-12-31",
+  "retrieved_utc": "2026-12-25T13:42:58Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2021",
+  "file": "data/bi_pihps_rice_monthly_t3_2021.json",
+  "sha256": "ca3b3d539a1cc27a01458d28b2fe2343635c9cbfdd1896c0b6b5325e4398527c",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2021-01-01&end_date=2021-12-31",
+  "retrieved_utc": "2026-12-25T13:38:58Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2022",
+  "file": "data/bi_pihps_rice_daily_2022.json",
+  "sha256": "b076026029f2495ac47bd9264aead6ebbcb60409680ec2224ebfcfb79b97b514",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2022-01-01&end_date=2022-12-31",
+  "retrieved_utc": "2026-12-25T13:43:17Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2022",
+  "file": "data/bi_pihps_rice_monthly_t3_2022.json",
+  "sha256": "fb3a12ee997b2ddb697769276531fefc162b35bc3b6cca6f4007218895154126",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2022-01-01&end_date=2022-12-31",
+  "retrieved_utc": "2026-12-25T13:39:00Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2023",
+  "file": "data/bi_pihps_rice_daily_2023.json",
+  "sha256": "8acc589d63ce0c9a97281715d415b7723dab365016dbec8d31046ea18b7f53b1",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2023-01-01&end_date=2023-12-31",
+  "retrieved_utc": "2026-12-25T13:43:38Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2023",
+  "file": "data/bi_pihps_rice_monthly_t3_2023.json",
+  "sha256": "e8720204a51375cc7482fb906bbbbe8332730e09ac9923c1a597fd9df0b21da1",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2023-01-01&end_date=2023-12-31",
+  "retrieved_utc": "2026-12-25T13:39:02Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2024",
+  "file": "data/bi_pihps_rice_daily_2024.json",
+  "sha256": "a97e43e84efed1400825289d603e1da361c02fe66c9869f11fc63a8279dba25b",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2024-01-01&end_date=2024-12-31",
+  "retrieved_utc": "2026-12-25T13:39:44Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2024",
+  "file": "data/bi_pihps_rice_monthly_t3_2024.json",
+  "sha256": "400048e1f640a4b8bba7a52778b8c5d5ed4fad60b79d220e5f9ebd18ebed7290",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2024-01-01&end_date=2024-12-31",
+  "retrieved_utc": "2026-12-25T13:39:04Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2025",
+  "file": "data/bi_pihps_rice_daily_2025.json",
+  "sha256": "8afe2e24c0970ac1ad19e1cbf5c86483c4df875e59a35aca8c1d98f8242fa0c0",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2025-01-01&end_date=2025-12-31",
+  "retrieved_utc": "2026-12-25T13:43:55Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2025",
+  "file": "data/bi_pihps_rice_monthly_t3_2025.json",
+  "sha256": "aa854b35129673268aa7e4c6069d84d63c8fab147ef87ba1a2831d8bd248487c",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2025-01-01&end_date=2025-12-31",
+  "retrieved_utc": "2026-12-25T13:39:05Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_daily_2026",
+  "file": "data/bi_pihps_rice_daily_2026.json",
+  "sha256": "41f5998c76f57d2ee10958d60ba514bb2db778e2a060aa36fc0b8b78f7d36314",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=1&start_date=2026-01-01&end_date=2026-12-31",
+  "retrieved_utc": "2026-12-25T13:40:03Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "bi_pihps_rice_monthly_t3_2026",
+  "file": "data/bi_pihps_rice_monthly_t3_2026.json",
+  "sha256": "063fca53feb6749145fdb32c00093764b57ff908ca12ef45de87ca705690d328",
+  "url": "https://www.bi.go.id/hargapangan/WebSite/TabelHarga/GetGridDataKomoditas?price_type_id=1&comcat_id=cat_1&province_id=&regency_id=&showKota=false&showPasar=false&tipe_laporan=3&start_date=2026-01-01&end_date=2026-12-31",
+  "retrieved_utc": "2026-12-25T13:39:06Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "fao_fpma_rice_national",
+  "file": "data/fao_fpma_rice_national.json",
+  "sha256": "e5c89ad742561576d9951fb710194740e926cf77fada02eaee4d596c2a0489a0",
+  "url": "https://fpma.fao.org/giews/v4/global/price_module/api/v1/FpmaSeriePrice/?uuid__in=e8830e09-cde2-46ae-8fd7-916a1982b0e1&periodicity=monthly",
+  "retrieved_utc": "2026-12-25T14:22:41Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "fao_fpma_market_2030",
+  "file": "data/fao_fpma_market_2030.json",
+  "sha256": "96f31d72ba490a647e94aea5e7e24fac28f3e3e4127bdd1cd63b91e8d025366a",
+  "url": "https://fpma.fao.org/giews/v4/global/price_module/api/v1/Market/2030/",
+  "retrieved_utc": "2026-12-25T14:22:41Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "fao_fpma_wheatflour_national",
+  "file": "data/fao_fpma_wheatflour_national.json",
+  "sha256": "1b211b408b0609614b547b2ce553da87347248ddcae5cacb9e432309946f04f4",
+  "url": "https://fpma.fao.org/giews/v4/global/price_module/api/v1/FpmaSeriePrice/?uuid__in=7819292a-caeb-4e2b-8d8a-2fbf4eeadd02&periodicity=monthly",
+  "retrieved_utc": "2026-12-25T14:22:42Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ },
+ {
+  "key": "fao_fpma_series_idn",
+  "file": "data/fao_fpma_series_idn.json",
+  "sha256": "d881abbb09784f4d9c94730afebd9ecb96f01ccd8a2c4cccb0b82020228aea6c",
+  "url": "https://fpma.fao.org/giews/v4/global/price_module/api/v1/FpmaSerie/?iso3_country_codes=IDN&page_size=100",
+  "retrieved_utc": "2026-12-25T14:12:37Z",
+  "how": "GET the URL again (no key needed) and compare the SHA-256; a later download may differ where the publisher has added or revised values."
+ }
+]

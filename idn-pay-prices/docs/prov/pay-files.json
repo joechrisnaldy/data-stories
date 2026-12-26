@@ -1,0 +1,66 @@
+[
+ {
+  "key": "ilostat-ear-mean-a",
+  "file": "data/ilostat_EAR_EMTA_SEX_NB_A_IDN.csv",
+  "sha256": "3e612c20272b6242b879aa4c24bb07e1c87d28ec411073ae61a8849bc3846b03",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_NB_A&ref_area=IDN&format=.csv",
+  "retrieved_utc": "2026-12-25T13:19:18Z",
+  "how": "Request the URL again from the ILOSTAT data or dictionary API; the ILO may revise values, so compare with the sha256."
+ },
+ {
+  "key": "ilostat-ear-median-a",
+  "file": "data/ilostat_EAR_EMTM_SEX_NB_A_IDN.csv",
+  "sha256": "755cf0325949a821003e2af7e9533a012335f4d30e69aaea220aa89b1077a834",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTM_SEX_NB_A&ref_area=IDN&format=.csv",
+  "retrieved_utc": "2026-12-25T13:19:19Z",
+  "how": "Request the URL again from the ILOSTAT data or dictionary API; the ILO may revise values, so compare with the sha256."
+ },
+ {
+  "key": "ilostat-ear-mean-q",
+  "file": "data/ilostat_EAR_EMTA_SEX_NB_Q_IDN.csv",
+  "sha256": "b5620d8444a2028c79f9a803d8a3f15ee65e460c51a86dc6242e857b6894bfaf",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=EAR_EMTA_SEX_NB_Q&ref_area=IDN&type=both&format=.csv",
+  "retrieved_utc": "2026-12-25T13:19:31Z",
+  "how": "Request the URL again from the ILOSTAT data or dictionary API; the ILO may revise values, so compare with the sha256. The request returns labels as well as codes, saved here under the listed name."
+ },
+ {
+  "key": "ilostat-note-indicator",
+  "file": "data/ilostat_note_indicator_en.csv",
+  "sha256": "d215eaa862f730403990682ed98f869b228eb992d0312b2525d615bf46d60cd4",
+  "url": "https://rplumber.ilo.org/metadata/dic/?var=note_indicator&lang=en&format=.csv",
+  "retrieved_utc": "2026-12-25T13:19:35Z",
+  "how": "Request the URL again from the ILOSTAT data or dictionary API; the ILO may revise values, so compare with the sha256."
+ },
+ {
+  "key": "ilostat-obs-status",
+  "file": "data/ilostat_obs_status_en.csv",
+  "sha256": "9035f5213171a0874919548bdb17e6e3d7bd1590527d8eb2df1a1ad267564249",
+  "url": "https://rplumber.ilo.org/metadata/dic/?var=obs_status&lang=en&format=.csv",
+  "retrieved_utc": "2026-12-25T13:19:37Z",
+  "how": "Request the URL again from the ILOSTAT data or dictionary API; the ILO may revise values, so compare with the sha256."
+ },
+ {
+  "key": "ilostat-note-source",
+  "file": "data/ilostat_note_source_en.csv",
+  "sha256": "8809293820428c3ff4c4fab159fdafd9c6a2d99d9e881b30c558540a2b6d1102",
+  "url": "https://rplumber.ilo.org/metadata/dic/?var=note_source&lang=en&format=.csv",
+  "retrieved_utc": "2026-12-25T13:19:36Z",
+  "how": "Request the URL again from the ILOSTAT data or dictionary API; the ILO may revise values, so compare with the sha256."
+ },
+ {
+  "key": "ilostat-employment-status",
+  "file": "data/ilostat_EMP_TEMP_SEX_STE_NB_A_IDN.csv",
+  "sha256": "d454c70756e287aa0fe6eda42e6dc78ea8e529f3c7f7142ee17799611537a0b0",
+  "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_STE_NB_A&ref_area=IDN&sex=SEX_T&type=both&format=.csv",
+  "retrieved_utc": "2026-12-25T13:22:18Z",
+  "how": "Request the URL again from the ILOSTAT data or dictionary API; the ILO may revise values, so compare with the sha256. The request returns labels as well as codes, saved here under the listed name."
+ },
+ {
+  "key": "bps_wages",
+  "file": "data/bps_wages.csv",
+  "sha256": "6af7a6b2794c1c6853cccf2bde10b4113501e27ee585ded8e88769e8723e4045",
+  "url": "https://www.cnbcindonesia.com/news/20261105141537-4-782640/rata-rata-upah-buruh-naik-27-pada-2026-jadi-rp-342-juta",
+  "retrieved_utc": "",
+  "how": "Transcribed from the stored articles named in each row; value_numeric is the same figure as a number."
+ }
+]

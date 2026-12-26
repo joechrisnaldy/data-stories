@@ -1,0 +1,18 @@
+[
+ {
+  "key": "petrol_prices",
+  "file": "data/petrol_prices.csv",
+  "sha256": "41c3db566012e3abe98dd184e4e45b4121d3fe1417f57f10bedc13963f1faced",
+  "url": "https://esdm.go.id/id/media-center/arsip-berita/pengalihan-subsidi-bbm-demi-subsidi-tepat-sasaran-dan-antisipasi-gejolak-minyak-dunia",
+  "retrieved_utc": "2026-12-25T22:48:33Z",
+  "how": "Transcribed row by row (each row names its document and quote) from sources/pet-bphmigas/bphmigas-20150301-premium.txt, sources/pet-esdm/esdm-20141231-price-policy.txt, sources/pet-esdm/esdm-20150119-premium.txt, sources/pet-esdm/esdm-20150328-bbm.txt, sources/pet-esdm/esdm-20160105-bbm.txt, sources/pet-esdm/esdm-20160401-bbm.txt, sources/pet-esdm/esdm-20220903-price-rise.txt, sources/pet-kemenkeu-2025/kemenkeu-apbnkita-202503.txt, sources/pet-kepmen/kepmen37-2022-abstract.txt, sources/pet-migas/migas-20150724-pertalite-launch.txt, sources/pet-migas/migas-20151008-package3.txt, sources/pet-news/aktual-20160330.txt, sources/pet-news/cnnindonesia-20161216.txt, sources/pet-news/detik-20150119.txt, sources/pet-news/detik-20190211.txt, sources/pet-news/liputan6-20150301.txt, sources/pet-news/liputan6-20150328.txt, sources/pet-pertamina-checks/bbk-20170801.txt, sources/pet-pertamina-checks/bbk-20171117.txt, sources/pet-pertamina-checks/bbk-20180701.txt, sources/pet-pertamina-checks/bbk-20190210.txt, sources/pet-pertamina-checks/bbk-20200105.txt, sources/pet-pertamina-checks/bbk-20200201.txt, sources/pet-pertamina-checks/bbk-20210101.txt, sources/pet-pertamina-checks/bbk-20210401.txt, sources/pet-pertamina/bbk-20160515.txt, sources/pet-pertamina/bbk-20170105.txt, sources/pet-pertamina/bbk-20170321.txt, sources/pet-pertamina/bbk-20170429.txt, sources/pet-pertamina/bbk-20180120.txt, sources/pet-pertamina/bbk-20180324.txt, sources/pet-pertamina/bbk-20190105.txt, sources/pet-pertamina/bbk-20210918.txt, sources/pet-setkab/setkab-20160104.txt, sources/pet-setkab/setkab-20160315.txt, sources/pet-setkab/setkab-20160330.txt; price_numeric is computed by script from the printed price; re-fetch each document at the address listed in section 13 of docs/prov/petrol.md, then run store_text.py on its folder."
+ },
+ {
+  "key": "heesi_fuel_sales",
+  "file": "data/heesi_fuel_sales.csv",
+  "sha256": "c9e361f0ad42014a060d67489db6b4ab7a7a3eaba923a0fb015fa5f2329c0de5",
+  "url": "https://esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf",
+  "retrieved_utc": "2026-12-25T13:18:53Z",
+  "how": "Transcribed from table 6.2.4 of the HEESI PDF stored in sources/en-heesi-2025/ (text copy made by store_text.py); download the PDF again from this URL; sales_numeric is computed by script from the printed figure."
+ }
+]

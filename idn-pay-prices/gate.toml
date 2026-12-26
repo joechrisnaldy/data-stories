@@ -1,0 +1,94 @@
+# Gate configuration for Post 35. Run from Projects/analytics-blog:  python3 -m gate idn-pay-prices
+# The slug is provisional until the title is set at drafting (step 6); the mdx line was added at step 8.
+[post]
+slug = "the-math-isnt-mathing"
+source = "draft/the-math-isnt-mathing.src.md"
+rendered = "draft/the-math-isnt-mathing.md"
+results = "results.json"
+sources = "docs/sources.json"
+build = ["build_analysis.py"]
+charts = "make_charts.py"
+chart_dir = "charts"
+docx = "draft/the-math-isnt-mathing.docx"
+mdx = "../../joechrisnaldy-portfolio/site/src/content/blog/the-math-isnt-mathing.mdx"
+extra = [["docs/README.src.md", "README.md"], ["docs/data-README.src.md", "data/README.md"]]
+
+# ---------------------------------------------------------------------------------------------------
+# [allow]: words or digits that are not results. Every entry says why. Stale entries fail the gate.
+[allow]
+"1,300 VA" = "the name of a household connection class in the electricity tariff (docs/provenance-audit.md, Permen ESDM 7 of 2024: R-1/TR 1.300 VA); a name, not a quantity"
+"RON 88" = "the octane grade that names Premium petrol in the ministry handbook's table 6.2.4 (sources/en-heesi-2025/heesi-2025.txt); a name, not a quantity"
+"RON 90" = "the octane grade that names Pertalite petrol in the ministry handbook's table 6.2.4 (sources/en-heesi-2025/heesi-2025.txt); a name, not a quantity"
+"CC BY-NC-SA 4.0" = "the name of the licence FAO's catalog lists for the food price data (docs/provenance-audit.md, rice part); a name, not a quantity"
+"million people into poverty" = "the unit of the bound figure world_bank.poverty_millions"
+"Dotted stretches cross one of these" = "chart notes: 'one' is a pronoun for the breaks and the jump the same note describes; not a quantity"
+"from before the break with one after it" = "chart 1 note: 'one' stands for a survey round; ILOSTAT's annual values for the flagged years pool a February and an August round (docs/provenance-audit.md, pay part, section 5)"
+"does not start at zero" = "chart 1 note: describes the vertical axis, which test_charts.py checks against the axis itself"
+"The two price series" = "chart 2 note: the FAO and Bank Indonesia series the chart draws"
+"until one national price from" = "chart 3 note: Pertalite has had a single national price since the year printed after it (data/petrol_prices.csv, area national)"
+"the first two years are rounded to the nearest ten kWh" = "chart 3 note: energy.py rounds the years in PLN_ONLY_YEARS to ten kWh, stated in results.json energy.electricity.rounding"
+"one expert's proposal" = "chart 4 note: the proposal of Andry Satrio Nugroho (sources/scen-owrite/owrite-20261217.txt)"
+
+# ---------------------------------------------------------------------------------------------------
+# [claims]: every universal, superlative or causal word sits inside a phrase naming its licence.
+[claims]
+"So I can't say yet whether pay is catching up with consumer prices" = "results.json later_pay: pay trails consumer prices on the August surveys (august.pay_ahead false) and leads them on the February surveys (february.pay_ahead true); the build stops if the two come to agree"
+"My heart always wants to go home" = "the owner's own statement of feeling, in the owner's words"
+"flat at best" = "results.json: real average pay from the first year after the jump to the last pay year falls on February rounds (rounds.2017Q1_2024Q1) and on yearly averages (mean.windows.2017_2024), and is about level on August rounds (rounds.2017Q3_2024Q3)"
+"of everyone employed" = "the base of real_pay.coverage.employees_share_pct: ILOSTAT's total employment, all statuses"
+"I can't tell how much of it is pay" = "docs/provenance-audit.md, pay part: the cause of the step is not established; the questionnaire redesign coincides with it"
+"None of that is a collapse" = "refers to the changes in the paragraph before it, the largest a fall of real_pay.rounds.2017Q1_2024Q1.fall_pct percent over seven years"
+"Nobody spends a whole month's pay on rice" = "a figure of speech introducing the yardstick; no data claim rests on it"
+"the best-selling grade" = "HEESI table 6.2.4 (data/heesi_fuel_sales.csv and the RON 92 rows quoted in docs/prov/petrol.md): the grade with the largest sales each year"
+"there was none so far" = "sources/scen-cnbc/cnbc-20261223.txt: 'Belum ada, sampai jam ini belum ada'"
+"check it against everything else" = "a statement of what the author will do; 'everything else' is the consumer price index"
+"None of this is financial advice" = "the post's own disclaimer"
+"At least now my brain has numbers to argue with" = "a turn of phrase closing the post; no data claim"
+"read each line only against itself" = "chart 2 note: an instruction to the reader; results.json rice.fao_over_pihps_pct gives the level gap"
+"Petrol is the best-selling petrol grade each year" = "HEESI table 6.2.4, as for 'the best-selling grade'"
+"the Jakarta price (the lowest tier)" = "docs/provenance-audit.md, petrol part, section 5: Pertamina's price lists show DKI Jakarta in the lowest Pertalite tier"
+"rounded to the nearest ten kWh" = "energy.py PLN_ONLY_DIGITS"
+"None of these is a forecast" = "docs/provenance-audit.md, scenarios part: the World Bank range is a what-if and the petrol steps are a proposal; the average is this post's arithmetic"
+"leaving out every step that touches a survey break" = "pay.py typical_raise: changes across a break, and changes that start on a pooled year, are left out (results.json raises.mean.n)"
+"Charts and results mark every break" = "windows.crosses names the breaks of each change; test_charts.py test_breaks_are_marked checks each plotted break"
+
+# ---------------------------------------------------------------------------------------------------
+# [pairs]: a paragraph that sets figures from different samples side by side, with the reason.
+[pairs]
+"That leaves the years since" = {reason = "each figure is a change between national averages from the same survey; n counts the survey rounds or years in the window, not people, so there is no sample of respondents to show", paths = ["real_pay.rounds.2017Q1_2024Q1", "real_pay.mean.windows.2017_2024"]}
+"Nobody spends a whole month's pay" = {reason = "the same prices divided into average and median pay; n counts the years in the window, equal for both", paths = ["rice.pihps.windows.2018_2024", "rice.pihps.windows_median.2018_2024"]}
+"For a while rice was" = {reason = "two consecutive spans of the same monthly price series; n counts months, and the paragraph gives the dates of each span", paths = ["rice.against_cpi_to_2022", "rice.against_cpi_since_2022"]}
+"For petrol I followed" = {reason = "the same prices divided into average and median pay; n counts the years in the window, equal for both", paths = ["energy.petrol.windows.2017_2024", "energy.petrol.windows_median.2017_2024"]}
+"Electricity went the other way" = {reason = "the same pay divided by two published prices over the same years; n counts the years, equal for both", paths = ["energy.electricity.windows.2017_2024", "energy.heesi_check.windows.2017_2024"]}
+"At Rp{{scenario_litres.price_proposal_end:int}} a litre" = {reason = "the typical raise over all usable years and over the recent ones; n counts yearly changes and is printed in the note of the chart above the paragraph", paths = ["raises.mean", "raises.mean.since_2017"]}
+
+# ---------------------------------------------------------------------------------------------------
+# [published]: front-matter and alt-text templates, written with the draft (step 6).
+[published]
+seoTitle = "Indonesia Cost of Living: Has Pay Kept Up With Prices?"
+excerpt = "People on TikTok are pessimistic about Indonesia, so I did the math. From {{years.after_jump:year}} to {{years.pay_last:year}} average pay was flat at best after inflation, and in {{years.pay_last:year}} a month's average pay bought {{rice.pihps.windows.2018_2024.fall_pct:dec1}} percent less rice than in {{years.rice_first:year}}, less petrol, and more electricity."
+metaDescription = "Average pay in Indonesia was flat at best after inflation from {{years.after_jump:year}} to {{years.pay_last:year}}. By {{years.pay_last:year}} it bought {{rice.pihps.windows.2018_2024.fall_pct:dec1}} percent less rice than in {{years.rice_first:year}}."
+"alt:ip-1-real-pay.png" = "Lines of average and median monthly pay of Indonesian employees after inflation, {{years.pay_first:year}} to {{years.pay_last:year}}: level or lower until {{years.before_jump:year}}, a jump across {{years.jump:year}} drawn dotted, since the survey may be part of it, then no clear rise."
+"alt:ip-2-rice.png" = "Lines of the kilograms of rice a month's average pay buys in Indonesia. At Bank Indonesia prices it goes from {{rice.pihps.series[year=2018].kg_mean:dec0}} in {{years.rice_first:year}} to {{rice.pihps.series[year=2024].kg_mean:dec0}} in {{years.pay_last:year}}. A separate line at FAO prices ends in {{years.fao_last:year}}."
+"alt:ip-3-petrol-electricity.png" = "Lines of what a month's average pay buys in Indonesia: petrol falls from {{energy.petrol.series[year=2017].litres_mean:dec0}} litres in {{years.after_jump:year}} to {{energy.petrol.series[year=2024].litres_mean:dec0}} in {{years.pay_last:year}}, while electricity at the 1,300 VA home tariff rises from {{energy.electricity.series[year=2017].kwh_mean:int}} to {{energy.electricity.series[year=2024].kwh_mean:int}} kWh."
+"alt:ip-4-scenarios.png" = "Horizontal bars of how much less petrol or rice a month's average pay would buy if prices rose. With Pertalite at Rp{{proposal.price_after_both:int}} it is {{scenarios[key=pertalite_full].flat_pay.fall_pct:dec1}} percent less at flat pay and {{scenarios[key=pertalite_full].with_typical_raise.fall_pct:dec1}} percent less after a typical raise."
+
+# ---------------------------------------------------------------------------------------------------
+# [seo]: the target search, pasted from suggest_searches.py (data-story step 6).
+[seo]
+prefix = "indonesia cost of living"
+autocomplete = [
+  "indonesia cost of living",
+  "indonesia cost of living vs us",
+  "indonesia cost of living per month",
+  "indonesia cost of living in usd",
+  "indonesia cost of living vs india",
+  "indonesia cost of living in inr",
+  "indonesia cost of living crisis",
+  "indonesia cost of living vs philippines",
+  "indonesia cost of living vs uk",
+  "indonesia cost of living reddit",
+]
+checked = "2026-12-25"
+query = "indonesia cost of living crisis"
+keywords = ["Indonesia", "cost of living"]

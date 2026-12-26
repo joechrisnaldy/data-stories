@@ -1,0 +1,18 @@
+[
+ {
+  "key": "bi_seki_cpi",
+  "file": "data/bi_seki_TABEL8_1.xls",
+  "sha256": "161dde69c57a5c54e91c9b1e36c610df5675d103b1c8d9420f917d7ba7f269fd",
+  "url": "https://www.bi.go.id/SEKI/tabel/TABEL8_1.xls",
+  "retrieved_utc": "2026-12-25T13:18:52Z",
+  "how": "Download the URL and compare the sha256; Bank Indonesia overwrites this file at each monthly update, so a later download may differ."
+ },
+ {
+  "key": "bis_cpi_id",
+  "file": "data/bis_cpi_long_id.csv",
+  "sha256": "fb69e4dcc00b4eac40c5910895d5b383c5dd2073f473b9994ed91c09fe9e08f9",
+  "url": "https://data.bis.org/static/bulk/WS_LONG_CPI_csv_flat.zip",
+  "retrieved_utc": "2026-12-25T13:19:06Z",
+  "how": "Unzip sources/cpi-bis-data/WS_LONG_CPI_csv_flat.zip (or download the URL) and keep the header line plus every line whose REF_AREA field is 'ID: Indonesia', unchanged."
+ }
+]

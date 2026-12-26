@@ -1,0 +1,26 @@
+[
+ {
+  "key": "heesi_t44",
+  "file": "data/heesi_t44.csv",
+  "sha256": "c44e59354e72868055888b11fb119c9fc277e1bff70c8f3e678513f2407d0748",
+  "url": "https://esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf",
+  "retrieved_utc": "2026-12-25T13:18:53Z",
+  "how": "Transcribed by script from table 4.4 in sources/en-heesi-2025/heesi-2025.txt, a text copy of the PDF at this URL. Numeric column added by script."
+ },
+ {
+  "key": "heesi_conversion",
+  "file": "data/heesi_conversion.csv",
+  "sha256": "edd43a829c2a9fcafed934ca52c373a30908d5c81677a4c48245d872d57f924d",
+  "url": "https://esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf",
+  "retrieved_utc": "2026-12-25T13:18:53Z",
+  "how": "Transcribed by script from Annex 03 of the same HEESI text copy. Numeric column added by script."
+ },
+ {
+  "key": "tariff_1300va",
+  "file": "data/tariff_1300va.csv",
+  "sha256": "c87e021133155eabc482b05f2f9cc38cbd6b0418c718d9fd09d73b3c7d39edd0",
+  "url": "https://www.esdm.go.id/id/media-center/arsip-berita",
+  "retrieved_utc": "2026-12-25T21:10:06Z",
+  "how": "Built from the ESDM releases in sources/en-esdm-tariff/ and the PLN blog captures, one PDF and hand transcriptions of PLN images in sources/en-pln/ (retrieved on 2026-12-25; retrieved_utc is the build time). Quotes and value sources revised, numeric and printable columns added by script (scratchpad fix-energy/fix.py)."
+ }
+]

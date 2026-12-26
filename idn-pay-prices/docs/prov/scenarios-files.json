@@ -1,0 +1,10 @@
+[
+ {
+  "key": "scenarios",
+  "file": "data/scenarios.csv",
+  "sha256": "233817ceaac7fce914ae220577afff1977cef250c6aedb6c7f6547c8337655e7",
+  "url": "https://www.owrite.id/ekbis/2026/12/17/demi-menahan-inflasi-harga-pertalite-diusulkan-naik-bertahap-pada-2027/",
+  "retrieved_utc": "2026-12-25T22:45:23Z",
+  "how": "Transcribed from the stored text copies named in each row (OWRITE 17 Dec 2026, Bloomberg Technoz 131160 and 130723, World Bank Indonesia Economic Prospects Dec 2026; pertalite_now from the Kemenkeu APBN KiTa deck of Nov 2026); value_numeric is computed from value by script; retrieved_utc is the build time of the transcription."
+ }
+]
