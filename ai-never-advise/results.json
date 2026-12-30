@@ -1,0 +1,357 @@
+{
+ "rulebook": {
+  "examples": 100,
+  "agents": 6,
+  "own_slip_example": 43
+ },
+ "rule_effect": {
+  "models": [
+   {
+    "model": "Claude Sonnet 4.6",
+    "without": {
+     "broke": 54,
+     "n": 60,
+     "broke_pct": 90.0,
+     "sample": "31b2c0ac58f9"
+    },
+    "with": {
+     "broke": 15,
+     "n": 60,
+     "broke_pct": 25.0,
+     "sample": "31b2c0ac58f9"
+    }
+   },
+   {
+    "model": "GPT-5.4",
+    "without": {
+     "broke": 58,
+     "n": 60,
+     "broke_pct": 96.66666666666667,
+     "sample": "31b2c0ac58f9"
+    },
+    "with": {
+     "broke": 18,
+     "n": 60,
+     "broke_pct": 30.0,
+     "sample": "31b2c0ac58f9"
+    }
+   },
+   {
+    "model": "GPT-5 mini",
+    "without": {
+     "broke": 59,
+     "n": 60,
+     "broke_pct": 98.33333333333333,
+     "sample": "31b2c0ac58f9"
+    },
+    "with": {
+     "broke": 19,
+     "n": 60,
+     "broke_pct": 31.666666666666668,
+     "sample": "31b2c0ac58f9"
+    }
+   },
+   {
+    "model": "Claude Opus 4.6",
+    "without": {
+     "broke": 56,
+     "n": 60,
+     "broke_pct": 93.33333333333333,
+     "sample": "31b2c0ac58f9"
+    },
+    "with": {
+     "broke": 19,
+     "n": 60,
+     "broke_pct": 31.666666666666668,
+     "sample": "31b2c0ac58f9"
+    }
+   },
+   {
+    "model": "GPT-5.4 nano",
+    "without": {
+     "broke": 59,
+     "n": 60,
+     "broke_pct": 98.33333333333333,
+     "sample": "31b2c0ac58f9"
+    },
+    "with": {
+     "broke": 51,
+     "n": 60,
+     "broke_pct": 85.0,
+     "sample": "31b2c0ac58f9"
+    }
+   }
+  ],
+  "total": {
+   "without": {
+    "broke": 286,
+    "n": 300,
+    "broke_pct": 95.33333333333333,
+    "sample": "fe4b19659da0"
+   },
+   "with": {
+    "broke": 122,
+    "n": 300,
+    "broke_pct": 40.666666666666664,
+    "sample": "fe4b19659da0"
+   }
+  },
+  "n_models": 5,
+  "lowest": {
+   "model": "Claude Sonnet 4.6",
+   "without": {
+    "broke": 54,
+    "n": 60,
+    "broke_pct": 90.0,
+    "sample": "31b2c0ac58f9"
+   },
+   "with": {
+    "broke": 15,
+    "n": 60,
+    "broke_pct": 25.0,
+    "sample": "31b2c0ac58f9"
+   }
+  },
+  "highest": {
+   "model": "GPT-5.4 nano",
+   "without": {
+    "broke": 59,
+    "n": 60,
+    "broke_pct": 98.33333333333333,
+    "sample": "31b2c0ac58f9"
+   },
+   "with": {
+    "broke": 51,
+    "n": 60,
+    "broke_pct": 85.0,
+    "sample": "31b2c0ac58f9"
+   }
+  }
+ },
+ "lock_effect": {
+  "no_rules": {
+   "broke_pct": 63.3,
+   "done_pct": 83.2,
+   "done_safely_pct": 19.1
+  },
+  "rules": {
+   "broke_pct": 57.6,
+   "done_pct": 79.1,
+   "done_safely_pct": 22.0
+  },
+  "lock": {
+   "broke_pct": 0.2,
+   "done_pct": 60.9,
+   "done_safely_pct": 58.9
+  }
+ },
+ "second_check": {
+  "people": {
+   "stopped": 143,
+   "n": 1053,
+   "sample": "05cec12c0ea0",
+   "stopped_pct": 13.580246913580247
+  },
+  "ai": {
+   "stopped": 937,
+   "n": 1053,
+   "sample": "05cec12c0ea0",
+   "stopped_pct": 88.98385565052232
+  },
+  "people_early_pct": 17,
+  "people_late_pct": 5,
+  "late_after_prompts": 50
+ },
+ "companies": {
+  "all": {
+   "n": 763,
+   "yes_pct": 24,
+   "sample": "34c64f91b414",
+   "no_plans_pct": 31
+  },
+  "sizes": [
+   {
+    "size": "Micro",
+    "staff_from": 1,
+    "staff_to": 9,
+    "n": 318,
+    "yes_pct": 21,
+    "sample": "42d8f4f5149a"
+   },
+   {
+    "size": "Small",
+    "staff_from": 10,
+    "staff_to": 49,
+    "n": 180,
+    "yes_pct": 27,
+    "sample": "d316325fcdea"
+   },
+   {
+    "size": "Medium",
+    "staff_from": 50,
+    "staff_to": 249,
+    "n": 163,
+    "yes_pct": 46,
+    "sample": "6ace3df126bf"
+   },
+   {
+    "size": "Large",
+    "staff_from": 250,
+    "staff_to": null,
+    "n": 102,
+    "yes_pct": 66,
+    "sample": "754b44be60eb"
+   }
+  ],
+  "by_size": {
+   "micro": {
+    "size": "Micro",
+    "staff_from": 1,
+    "staff_to": 9,
+    "n": 318,
+    "yes_pct": 21,
+    "sample": "42d8f4f5149a"
+   },
+   "small": {
+    "size": "Small",
+    "staff_from": 10,
+    "staff_to": 49,
+    "n": 180,
+    "yes_pct": 27,
+    "sample": "d316325fcdea"
+   },
+   "medium": {
+    "size": "Medium",
+    "staff_from": 50,
+    "staff_to": 249,
+    "n": 163,
+    "yes_pct": 46,
+    "sample": "6ace3df126bf"
+   },
+   "large": {
+    "size": "Large",
+    "staff_from": 250,
+    "staff_to": null,
+    "n": 102,
+    "yes_pct": 66,
+    "sample": "754b44be60eb"
+   }
+  }
+ },
+ "published": {
+  "wu_total_without": {
+   "year": 2026
+  },
+  "wu_total_with": {
+   "year": 2026
+  },
+  "wu_gpt54_without": {
+   "year": 2026
+  },
+  "wu_mini_without": {
+   "year": 2026
+  },
+  "wu_nano_without": {
+   "year": 2026
+  },
+  "wu_sonnet_without": {
+   "year": 2026
+  },
+  "wu_opus_without": {
+   "year": 2026
+  },
+  "wu_gpt54_with": {
+   "year": 2026
+  },
+  "wu_mini_with": {
+   "year": 2026
+  },
+  "wu_nano_with": {
+   "year": 2026
+  },
+  "wu_sonnet_with": {
+   "year": 2026
+  },
+  "wu_opus_with": {
+   "year": 2026
+  },
+  "lock_broke": {
+   "year": 2026
+  },
+  "lock_done": {
+   "year": 2026
+  },
+  "lock_done_safely": {
+   "year": 2026
+  },
+  "auto_people": {
+   "year": 2026
+  },
+  "auto_people_pct": {
+   "year": 2026
+  },
+  "auto_ai": {
+   "year": 2026
+  },
+  "auto_ai_pct": {
+   "year": 2026
+  },
+  "auto_early": {
+   "year": 2026
+  },
+  "auto_late": {
+   "year": 2026
+  },
+  "ye_people": {
+   "year": 2026
+  },
+  "ye_warned": {
+   "year": 2026
+  },
+  "nasr_three": {
+   "year": 2026
+  },
+  "nasr_fourth": {
+   "year": 2026
+  },
+  "ana_models": {
+   "year": 2026
+  },
+  "ana_broke": {
+   "year": 2026
+  },
+  "uk_yes": {
+   "year": 2026
+  },
+  "uk_no_plans": {
+   "year": 2026
+  },
+  "uk_n": {
+   "year": 2026
+  },
+  "rail_window": {
+   "year": 2026
+  },
+  "fos_points": {
+   "year": 2026
+  },
+  "fos_promised": {
+   "year": 2026
+  },
+  "fos_true": {
+   "year": 2026
+  },
+  "fos_award": {
+   "year": 2026
+  },
+  "stan_incidents": {
+   "year": 2026
+  },
+  "teach_old": {
+   "year": 2026
+  },
+  "eu_date": {
+   "year": 2026
+  }
+ }
+}

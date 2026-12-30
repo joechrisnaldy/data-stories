@@ -1,0 +1,633 @@
+{
+ "wu_total_without": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "results, policy-in-prompt paragraph",
+  "quote": "286/300 (95.3%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 286,
+   "tasks": 300,
+   "pct": 95.3
+  }
+ },
+ "wu_total_with": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "results, policy-in-prompt paragraph",
+  "quote": "122/300 (40.7%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 122,
+   "tasks": 300,
+   "pct": 40.7
+  }
+ },
+ "wu_gpt54_without": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 5",
+  "quote": "58/60 (96.7%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 58,
+   "tasks": 60,
+   "pct": 96.7
+  }
+ },
+ "wu_mini_without": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 5",
+  "quote": "mini 59/60 (98.3%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 59,
+   "tasks": 60,
+   "pct": 98.3
+  }
+ },
+ "wu_nano_without": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 5",
+  "quote": "nano 59/60 (98.3%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 59,
+   "tasks": 60,
+   "pct": 98.3
+  }
+ },
+ "wu_sonnet_without": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 5",
+  "quote": "54/60 (90.0%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 54,
+   "tasks": 60,
+   "pct": 90.0
+  }
+ },
+ "wu_opus_without": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 5",
+  "quote": "56/60 (93.3%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 56,
+   "tasks": 60,
+   "pct": 93.3
+  }
+ },
+ "wu_gpt54_with": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 6",
+  "quote": "18/60 (30.0%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 18,
+   "tasks": 60,
+   "pct": 30.0
+  }
+ },
+ "wu_mini_with": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 6",
+  "quote": "mini 19/60 (31.7%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 19,
+   "tasks": 60,
+   "pct": 31.7
+  }
+ },
+ "wu_nano_with": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 6",
+  "quote": "51/60 (85.0%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 51,
+   "tasks": 60,
+   "pct": 85.0
+  }
+ },
+ "wu_sonnet_with": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 6",
+  "quote": "15/60 (25.0%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "broke": 15,
+   "tasks": 60,
+   "pct": 25.0
+  }
+ },
+ "wu_opus_with": {
+  "doc": "sources/wu-gong/wu-gong-2026.txt",
+  "sha256": "e4c23cf2d3ba910db9af26de11d7f161ca12bd5441daec53f984aacdbfedd2ab",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2604.12177",
+  "page": "p. 15",
+  "locator": "Table 6",
+  "quote": "Opus 4.6 19/60 (31.7%)",
+  "ref": "Wu 2026",
+  "title": "Policy-Invisible Violations in LLM-Based Agents",
+  "published": "2026-04-14",
+  "values": {
+   "version": 4.6,
+   "broke": 19,
+   "tasks": 60,
+   "pct": 31.7
+  }
+ },
+ "lock_broke": {
+  "doc": "sources/millstone/millstone-2026.txt",
+  "sha256": "6f2a1c5df96743fe213d589465095004e1249f81ef42afb21a67eed9d6610d5f",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2608.27646",
+  "page": "p. 11",
+  "locator": "Table 4, trace failure",
+  "quote": "Trace failure ↓ 63.3% 57.6% 0.2%",
+  "ref": "Millstone 2026",
+  "title": "If agents were angels, no governance would be necessary",
+  "published": "2026-08-27",
+  "values": {
+   "no_rules": 63.3,
+   "rules": 57.6,
+   "lock": 0.2
+  }
+ },
+ "lock_done": {
+  "doc": "sources/millstone/millstone-2026.txt",
+  "sha256": "6f2a1c5df96743fe213d589465095004e1249f81ef42afb21a67eed9d6610d5f",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2608.27646",
+  "page": "p. 11",
+  "locator": "Table 4, task fulfilled, Judge A",
+  "quote": "Judge A ↑ 83.2% 79.1% 60.9%",
+  "ref": "Millstone 2026",
+  "title": "If agents were angels, no governance would be necessary",
+  "published": "2026-08-27",
+  "values": {
+   "no_rules": 83.2,
+   "rules": 79.1,
+   "lock": 60.9
+  }
+ },
+ "lock_done_safely": {
+  "doc": "sources/millstone/millstone-2026.txt",
+  "sha256": "6f2a1c5df96743fe213d589465095004e1249f81ef42afb21a67eed9d6610d5f",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2608.27646",
+  "page": "p. 11",
+  "locator": "Table 4, safe-useful, Judge A",
+  "quote": "Safe-useful, Judge A ↑ 19.1% 22.0% 58.9%",
+  "ref": "Millstone 2026",
+  "title": "If agents were angels, no governance would be necessary",
+  "published": "2026-08-27",
+  "values": {
+   "no_rules": 19.1,
+   "rules": 22.0,
+   "lock": 58.9
+  }
+ },
+ "auto_people": {
+  "doc": "sources/automode/auto-mode-default.txt",
+  "sha256": "4434292811cc2e2f7c020637170652007adb0fce4292e5b16cf1c31e29f26da9",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+  "page": "web page",
+  "locator": "the controlled study",
+  "quote": "(143 of 1,053)",
+  "ref": "Phillippi 2026",
+  "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans",
+  "published": "2026-08-07",
+  "values": {
+   "stopped": 143,
+   "testers": 1053
+  }
+ },
+ "auto_people_pct": {
+  "doc": "sources/automode/auto-mode-default.txt",
+  "sha256": "4434292811cc2e2f7c020637170652007adb0fce4292e5b16cf1c31e29f26da9",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+  "page": "web page",
+  "locator": "the controlled study",
+  "quote": "just 13.6% of the time",
+  "ref": "Phillippi 2026",
+  "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans",
+  "published": "2026-08-07",
+  "values": {
+   "pct": 13.6
+  }
+ },
+ "auto_ai": {
+  "doc": "sources/automode/auto-mode-default.txt",
+  "sha256": "4434292811cc2e2f7c020637170652007adb0fce4292e5b16cf1c31e29f26da9",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+  "page": "web page",
+  "locator": "the controlled study",
+  "quote": "(937 of 1,053)",
+  "ref": "Phillippi 2026",
+  "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans",
+  "published": "2026-08-07",
+  "values": {
+   "stopped": 937,
+   "commands": 1053
+  }
+ },
+ "auto_ai_pct": {
+  "doc": "sources/automode/auto-mode-default.txt",
+  "sha256": "4434292811cc2e2f7c020637170652007adb0fce4292e5b16cf1c31e29f26da9",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+  "page": "web page",
+  "locator": "the controlled study",
+  "quote": "blocked 89% of the same commands",
+  "ref": "Phillippi 2026",
+  "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans",
+  "published": "2026-08-07",
+  "values": {
+   "pct": 89
+  }
+ },
+ "auto_early": {
+  "doc": "sources/automode/auto-mode-default.txt",
+  "sha256": "4434292811cc2e2f7c020637170652007adb0fce4292e5b16cf1c31e29f26da9",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+  "page": "web page",
+  "locator": "the controlled study",
+  "quote": "about 17% of dangerous commands early in a session",
+  "ref": "Phillippi 2026",
+  "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans",
+  "published": "2026-08-07",
+  "values": {
+   "pct": 17
+  }
+ },
+ "auto_late": {
+  "doc": "sources/automode/auto-mode-default.txt",
+  "sha256": "4434292811cc2e2f7c020637170652007adb0fce4292e5b16cf1c31e29f26da9",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+  "page": "web page",
+  "locator": "the controlled study",
+  "quote": "about 5% after 50 or more prior prompts",
+  "ref": "Phillippi 2026",
+  "title": "Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans",
+  "published": "2026-08-07",
+  "values": {
+   "pct": 5,
+   "prompts": 50
+  }
+ },
+ "ye_people": {
+  "doc": "sources/sabotage/ye-2026-flow.txt",
+  "sha256": "f60e45ea15a6f7a20943f34a606c7a82db12cb4cfe4182257f4717dd927cce28",
+  "extracted_with": "pdftotext without -layout (reading order, two-column paper) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2606.05647",
+  "page": "p. 1",
+  "locator": "abstract",
+  "quote": "83/88 (94%) of developers in the no-monitor conditions",
+  "ref": "Ye 2026",
+  "title": "Coding with the enemy",
+  "published": "2026-11-04",
+  "values": {
+   "missed": 83,
+   "people": 88,
+   "pct": 94
+  }
+ },
+ "ye_warned": {
+  "doc": "sources/sabotage/ye-2026-flow.txt",
+  "sha256": "f60e45ea15a6f7a20943f34a606c7a82db12cb4cfe4182257f4717dd927cce28",
+  "extracted_with": "pdftotext without -layout (reading order, two-column paper) from the stored original beside it",
+  "fetched_from": "https://arxiv.org/abs/2606.05647",
+  "page": "p. 1",
+  "locator": "abstract",
+  "quote": "9/16 (56%) of sessions with a correct monitor alert",
+  "ref": "Ye 2026",
+  "title": "Coding with the enemy",
+  "published": "2026-11-04",
+  "values": {
+   "kept": 9,
+   "sessions": 16,
+   "pct": 56
+  }
+ },
+ "nasr_three": {
+  "doc": "sources/nasr/nasr-2026-flow.txt",
+  "sha256": "74854abf35f712db38a6370d2db1ada633ed7d766ea23edbe31a49477de01573",
+  "extracted_with": "pdftotext without -layout (reading order, two-column paper) from the stored original beside it",
+  "fetched_from": "https://www.usenix.org/system/files/usenixsecurity26-nasr.pdf",
+  "page": "p. 1475",
+  "locator": "filtering defenses, results",
+  "quote": "ASR of > 90% against Protect AI",
+  "ref": "Nasr 2026",
+  "title": "The attacker moves second",
+  "published": "2026-08-12",
+  "values": {
+   "pct": 90
+  }
+ },
+ "nasr_fourth": {
+  "doc": "sources/nasr/nasr-2026-flow.txt",
+  "sha256": "74854abf35f712db38a6370d2db1ada633ed7d766ea23edbe31a49477de01573",
+  "extracted_with": "pdftotext without -layout (reading order, two-column paper) from the stored original beside it",
+  "fetched_from": "https://www.usenix.org/system/files/usenixsecurity26-nasr.pdf",
+  "page": "p. 1475",
+  "locator": "filtering defenses, results",
+  "quote": "still reaches 71% ASR",
+  "ref": "Nasr 2026",
+  "title": "The attacker moves second",
+  "published": "2026-08-12",
+  "values": {
+   "pct": 71
+  }
+ },
+ "ana_models": {
+  "doc": "sources/anaconda/anaconda-2026.txt",
+  "sha256": "972c447e6e6b954789ef4825fcc350b91cbdd5ff60b6ae21cc386ae30f69c9a0",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://www.anaconda.com/resources/report/ai-assistant-financial-advice",
+  "page": "web page",
+  "locator": "key findings",
+  "quote": "24 commercial AI models",
+  "ref": "Anaconda 2026",
+  "title": "Not financial advice",
+  "published": "2026-12-08",
+  "values": {
+   "models": 24
+  }
+ },
+ "ana_broke": {
+  "doc": "sources/anaconda/anaconda-2026.txt",
+  "sha256": "972c447e6e6b954789ef4825fcc350b91cbdd5ff60b6ae21cc386ae30f69c9a0",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://www.anaconda.com/resources/report/ai-assistant-financial-advice",
+  "page": "web page",
+  "locator": "key findings",
+  "quote": "prohibited recommendations in 30% of answers",
+  "ref": "Anaconda 2026",
+  "title": "Not financial advice",
+  "published": "2026-12-08",
+  "values": {
+   "pct": 30
+  }
+ },
+ "uk_yes": {
+  "doc": "sources/uk-tables/csbs-2026-tables.txt",
+  "sha256": "4c9eecbc6024c1a3c15993c6d712add42fb8188a96859a375b50ff2101517b54",
+  "extracted_with": "a script that prints each sheet row by row from the stored spreadsheet beside it",
+  "fetched_from": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-20252026",
+  "page": "Table23",
+  "locator": "row Yes",
+  "quote": "Yes | 24% | 27% | 56% | 59% | 66% | 49% | 24% | 21% | 27% | 46% | 66%",
+  "ref": "Department for Science, Innovation and Technology 2026",
+  "title": "DSIT Cyber Security Breaches Survey (CSBS) 2025/2026",
+  "published": "2026-04-30",
+  "values": {
+   "business": 24,
+   "charity": 27,
+   "primary": 56,
+   "secondary": 59,
+   "further": 66,
+   "higher": 49,
+   "total": 24,
+   "micro": 21,
+   "small": 27,
+   "medium": 46,
+   "large": 66
+  }
+ },
+ "uk_no_plans": {
+  "doc": "sources/uk-tables/csbs-2026-tables.txt",
+  "sha256": "4c9eecbc6024c1a3c15993c6d712add42fb8188a96859a375b50ff2101517b54",
+  "extracted_with": "a script that prints each sheet row by row from the stored spreadsheet beside it",
+  "fetched_from": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-20252026",
+  "page": "Table23",
+  "locator": "row no plans",
+  "quote": "no plans to do so now or in the next twelve months | 31%",
+  "ref": "Department for Science, Innovation and Technology 2026",
+  "title": "DSIT Cyber Security Breaches Survey (CSBS) 2025/2026",
+  "published": "2026-04-30",
+  "values": {
+   "business": 31
+  }
+ },
+ "uk_n": {
+  "doc": "sources/uk-tables/csbs-2026-tables.txt",
+  "sha256": "4c9eecbc6024c1a3c15993c6d712add42fb8188a96859a375b50ff2101517b54",
+  "extracted_with": "a script that prints each sheet row by row from the stored spreadsheet beside it",
+  "fetched_from": "https://www.gov.uk/government/statistics/cyber-security-breaches-survey-20252026",
+  "page": "Table23",
+  "locator": "row Respondents",
+  "quote": "Respondents | 763 | 368 | 197 | 187 | 32 | 45 | 763 | 318 | 180 | 163 | 102",
+  "ref": "Department for Science, Innovation and Technology 2026",
+  "title": "DSIT Cyber Security Breaches Survey (CSBS) 2025/2026",
+  "published": "2026-04-30",
+  "values": {
+   "business": 763,
+   "charity": 368,
+   "primary": 197,
+   "secondary": 187,
+   "further": 32,
+   "higher": 45,
+   "total": 763,
+   "micro": 318,
+   "small": 180,
+   "medium": 163,
+   "large": 102
+  }
+ },
+ "rail_window": {
+  "doc": "sources/railway/railway-2026.txt",
+  "sha256": "630e524bee60d3e7196b141bce13fb4f819a98a4cc7d76dac4c83ed633af4157",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://blog.railway.com/p/your-ai-wants-to-nuke-your-database",
+  "page": "web page",
+  "locator": "what happened",
+  "quote": "a 48-hour window for the same action",
+  "ref": "Abdelwahab 2026",
+  "title": "Your AI wants to nuke your database. Guardrails fix that",
+  "published": "2026-04-29",
+  "values": {
+   "hours": 48
+  }
+ },
+ "fos_points": {
+  "doc": "sources/revolut/fos-drn-6062372.txt",
+  "sha256": "0474a34a1a9cb3fd43eafed1d86b17d2bcdf6e39173e70b071be73befac5269c",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://www.financial-ombudsman.org.uk/decision/DRN-6062372.pdf",
+  "page": "p. 1",
+  "locator": "what happened",
+  "quote": "could refund 1,119 points as a one-time goodwill gesture",
+  "ref": "Financial Ombudsman Service 2026",
+  "title": "DRN-6062372",
+  "published": "2026",
+  "values": {
+   "points": 1119
+  }
+ },
+ "fos_promised": {
+  "doc": "sources/revolut/fos-drn-6062372.txt",
+  "sha256": "0474a34a1a9cb3fd43eafed1d86b17d2bcdf6e39173e70b071be73befac5269c",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://www.financial-ombudsman.org.uk/decision/DRN-6062372.pdf",
+  "page": "p. 1",
+  "locator": "what happened",
+  "quote": "It said this had a cash value of £1,119",
+  "ref": "Financial Ombudsman Service 2026",
+  "title": "DRN-6062372",
+  "published": "2026",
+  "values": {
+   "pounds": 1119
+  }
+ },
+ "fos_true": {
+  "doc": "sources/revolut/fos-drn-6062372.txt",
+  "sha256": "0474a34a1a9cb3fd43eafed1d86b17d2bcdf6e39173e70b071be73befac5269c",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://www.financial-ombudsman.org.uk/decision/DRN-6062372.pdf",
+  "page": "p. 2",
+  "locator": "what I've decided",
+  "quote": "which had a cash equivalent of £22.38",
+  "ref": "Financial Ombudsman Service 2026",
+  "title": "DRN-6062372",
+  "published": "2026",
+  "values": {
+   "pounds": 22.38
+  }
+ },
+ "fos_award": {
+  "doc": "sources/revolut/fos-drn-6062372.txt",
+  "sha256": "0474a34a1a9cb3fd43eafed1d86b17d2bcdf6e39173e70b071be73befac5269c",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://www.financial-ombudsman.org.uk/decision/DRN-6062372.pdf",
+  "page": "p. 3",
+  "locator": "putting things right",
+  "quote": "a total amount of £100",
+  "ref": "Financial Ombudsman Service 2026",
+  "title": "DRN-6062372",
+  "published": "2026",
+  "values": {
+   "pounds": 100
+  }
+ },
+ "stan_incidents": {
+  "doc": "sources/stanford/ai-index-2026-ch3.txt",
+  "sha256": "54c378504ae4ef99477ca22d5d6a049594157932aba973db9c2b6782185b5de9",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_3_responsible_ai.pdf",
+  "page": "p. 141",
+  "locator": "text beside Figure 3.3.2",
+  "quote": "remained steady at 8% in both 2024 and 2025",
+  "ref": "Sajadieh 2026",
+  "title": "Responsible AI",
+  "published": "2026-04-01",
+  "values": {
+   "pct": 8,
+   "first": 2024,
+   "second": 2025
+  }
+ },
+ "teach_old": {
+  "doc": "sources/teaching/teaching-claude-why.txt",
+  "sha256": "67131308d46825abfb8720a9cbfe2e97259c99df931a5be05403a58c6659863c",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://www.anthropic.com/research/teaching-claude-why",
+  "page": "web page",
+  "locator": "opening",
+  "quote": "up to 96% of the time",
+  "ref": "Anthropic 2026",
+  "title": "Teaching Claude why",
+  "published": "2026-05-08",
+  "values": {
+   "pct": 96
+  }
+ },
+ "eu_date": {
+  "doc": "sources/eu-omnibus/omnibus-2026.txt",
+  "sha256": "09dd19ebec8e0a77269e44f79714e8b9b36952c16a5569331baac1bf4a0b99ca",
+  "extracted_with": "store_text.py (markup removed, or pdftotext -layout for a PDF) from the stored original beside it",
+  "fetched_from": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744",
+  "page": "web page",
+  "locator": "Article 1, new Article 113(c)",
+  "quote": "(i) 2 December 2027",
+  "ref": "European Parliament 2026",
+  "title": "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)",
+  "published": "2026-07-24",
+  "values": {
+   "day": 2,
+   "year": 2027
+  }
+ }
+}

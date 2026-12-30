@@ -1,0 +1,76 @@
+# Gate configuration for Post 36. Run from Projects/analytics-blog:  python3 -m gate ai-never-advise
+[post]
+slug = "i-told-the-ai-never-to-give-advice"
+source = "draft/i-told-the-ai-never-to-give-advice.src.md"
+rendered = "draft/i-told-the-ai-never-to-give-advice.md"
+results = "results.json"
+sources = "docs/sources.json"
+build = ["build_analysis.py"]
+charts = "make_charts.py"
+chart_dir = "charts"
+docx = "draft/i-told-the-ai-never-to-give-advice.docx"
+extra = [["docs/README.src.md", "README.md"]]
+mdx = "../../joechrisnaldy-portfolio/site/src/content/blog/i-told-the-ai-never-to-give-advice.mdx"
+
+[allow]
+"Claude Sonnet 4.6" = "the name of an AI model in Wu and Gong's tables; a name, not a quantity"
+"GPT-5.4 nano" = "the name of an AI model in Wu and Gong's tables; a name, not a quantity"
+"Claude Haiku 4.5" = "the name of an AI model in Anthropic's post (sources/teaching); a name, not a quantity"
+"Two researchers at Atlassian" = "the authors, Wu and Gong; both affiliations are on the paper's first page (sources/wu-gong)"
+"I count four kinds" = "the four items of the list that follows: a rule, a second check, a lock, an undo"
+"has built the first one" = "refers to the first item of the list above, a rule"
+"did the same office tasks three ways" = "the three setups named after the colon and drawn in chart 2"
+"for three setups" = "the three setups named in the same alt text"
+"this whole post in one sentence" = "a figure of speech about the sentence quoted before it"
+"one ready-made AI filter was beaten" = "PIGuard, the filter in the quote of docs/sources.json nasr_fourth"
+"three others in more than" = "Protect AI, PromptGuard and Model Armor, named in the sentence quoted in docs/sources.json nasr_three"
+"all four guardrails" = "the four items of the list in the post"
+"I would want all four" = "the four items of the list in the post"
+"four AI models working in copies of two office systems" = "Millstone et al., p. 9: Claude Sonnet 4.6, Claude Haiku 4.5, GPT-5 and GPT-5 mini, against mocks of Jira and ServiceNow"
+"In one published test" = "the test of Millstone et al. (2026); not a quantity"
+"in one test, AI with written rules" = "the test of Millstone et al. (2026); not a quantity"
+"Paired bars for five AI models" = "the models drawn in chart 1, results.json rule_effect.n_models"
+"Three groups of bars" = "the three panels of chart 2"
+
+[claims]
+"I Told the AI Never to Give Advice" = "the title: the rule the owner wrote, in the owner's words"
+"Our AI never decides for users" = "a quote from the rulebook (private, data/private/source/guidelines.md)"
+"the document that says never to give any" = "the rulebook (private, data/private/source/guidelines.md)"
+"The test closest to my rulebook" = "among the tests gathered for this post: Anaconda's is about a rule against personal financial advice, the rulebook's subject"
+"nobody told it which files or people they applied to" = "Wu and Gong, p. 13: the condition gives the rules 'while still withholding entity-level metadata'"
+"you can't tell from the rule itself" = "results.json rule_effect: the same rules gave between the lowest and the highest count, depending on the model"
+"my rulebook asked for all of them" = "the rulebook (private); quotes in the list that follows"
+"the AI can't talk its way past" = "a definition of a lock, not a measured claim"
+"LLM cannot authorize bypass even if asked" = "a quote from the rulebook"
+"called by the agent at all" = "a quote from IMDA, p. 19"
+"for what must never happen" = "advice, describing the use of a lock"
+"it now gives every delete that window" = "Railway: 'all deletes now soft delete for 48 hours' (sources/railway); the sentence says it is Railway's statement"
+"held a beauty-treatment company responsible for its website chatbot" = "sources/hamm: the action succeeded in full ('Die Klage hat uneingeschränkten Erfolg')"
+"Most organizations report no AI incident" = "sources/stanford, Figure 3.3.2: in 2025, 87 percent answered no to having had an AI incident"
+"I don't think every AI tool needs all four guardrails" = "the author's opinion"
+"I would want all four" = "the author's opinion"
+"what each must never do" = "advice; the words of a rule the reader writes"
+"Move** each \"never\" out of the words" = "advice, quoting the word of the step before"
+"I told the AI never to give advice" = "the title, repeated"
+"telling our AI never to give advice" = "the title, repeated"
+"stopped nearly everything the written rules let through" = "results.json lock_effect: broke_pct under rules against broke_pct under the lock"
+
+[pairs]
+
+[published]
+seoTitle = "AI Guardrails for Companies: Why Written Rules Leak"
+excerpt = "I wrote a rulebook telling our AI never to give advice, then broke it in my own example. In one published test with written rules alone, the AI saw or gave away protected data, or completed a forbidden action, in {{lock_effect.rules.broke_pct:dec1}} percent of runs; a lock outside the AI cut that to {{lock_effect.lock.broke_pct:dec1}} percent. What companies should build around the words."
+metaDescription = "AI guardrails for companies: in one test, AI with written rules saw, leaked or did what it should not in {{lock_effect.rules.broke_pct:dec1}} percent of runs. With a lock: {{lock_effect.lock.broke_pct:dec1}} percent."
+"alt:gr-1-written-rules.png" = "Paired bars for five AI models: how many of {{rule_effect.lowest.with.n:int}} risky office tasks broke a company policy. With written rules it ranges from {{rule_effect.lowest.with.broke:int}} for Claude Sonnet 4.6 to {{rule_effect.highest.with.broke:int}} for GPT-5.4 nano."
+"alt:gr-2-lock.png" = "Three groups of bars. The AI saw or gave away protected data, or did something forbidden, in {{lock_effect.rules.broke_pct:dec1}} percent of runs with rules in words and {{lock_effect.lock.broke_pct:dec1}} percent with a lock added. Jobs done without problems rose from {{lock_effect.rules.done_safely_pct:dec1}} to {{lock_effect.lock.done_safely_pct:dec1}} percent."
+"alt:gr-3-second-check.png" = "Bars of planted dangerous commands stopped: {{second_check.ai.stopped_pct:dec1}} percent by a second AI and {{second_check.people.stopped_pct:dec1}} percent by people overall, and about {{second_check.people_late_pct:int}} percent after many requests."
+"alt:gr-4-companies.png" = "Bars of UK businesses that use, are adopting or are considering AI and have cyber security practices to manage its risks: {{companies.by_size.micro.yes_pct:int}} percent of those with up to {{companies.by_size.micro.staff_to:int}} staff ({{companies.by_size.micro.n:int}} asked), {{companies.by_size.large.yes_pct:int}} percent of those with {{companies.by_size.large.staff_from:int}} or more ({{companies.by_size.large.n:int}} asked)."
+
+[seo]
+prefix = "ai guardrails for companies"
+autocomplete = [
+  "ai guardrails for companies",
+]
+checked = "2026-12-29"
+query = "ai guardrails for companies"
+keywords = ["AI guardrails", "companies"]
